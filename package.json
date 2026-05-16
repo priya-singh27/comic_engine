@@ -1,0 +1,14 @@
+{
+  "name": "comic_engine",
+  "version": "1.0.0",
+  "description": "Gita comic strip generator - daily Bhagavad Gita verses as comics",
+  "type": "module",
+  "scripts": {
+    "generate-sample": "node src/generate-dialogues.js --sample",
+    "generate-all": "node src/generate-dialogues.js --all"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.0"
+  }
+}

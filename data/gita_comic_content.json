@@ -1,0 +1,3710 @@
+[
+  {
+    "verse_id": "1.1",
+    "chapter_number": 1,
+    "verse_number": 1,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "धृतराष्ट्र उवाच\n\nधर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः।\n\nमामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय।।1.1।।\n ",
+    "transliteration": "dhṛitarāśhtra uvācha\ndharma-kṣhetre kuru-kṣhetre samavetā yuyutsavaḥ\nmāmakāḥ pāṇḍavāśhchaiva kimakurvata sañjaya\n",
+    "translation_hindi": "।।1.1।। धृतराष्ट्र बोले (टिप्पणी प0 1.2) - हे संजय! (टिप्पणी प0 1.3) धर्मभूमि कुरुक्षेत्र में युद्ध की इच्छा से इकट्ठे हुए मेरेे और पाण्डु के पुत्रों ने भी क्या किया?\n ",
+    "translation_english": "Dhṛtarāṣṭra said: “O Sanjaya, what did my people and the Pāṇḍavas do, gathered together on the holy field of Kurukshetra, eager for battle?”",
+    "scenario": "A young person anxious before an important exam or life decision, wondering what will happen next",
+    "lesson_hinglish": "Shuruat se pehle socho — kaun sa ground hai, kaun sa khel hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, kal mera engineering entrance hai. Sab log pooch rahe hain kya hoga, kitne marks aayenge. Main bahut ghabraaya hua hoon."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Ghabrana toh swabhavik hai, Arjun. Par ek baat batao — yeh exam kyun de rahe ho?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Matlab? Sab dete hain na... aur papa ne bhi kaha tha. Main toh bas result ke baare mein soch raha hoon."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dhritarashtra ne bhi pehle yahi socha — 'kya hoga'. Par asli sawaal hai — kis maidan mein khade ho, aur kyun? Woh samajh lo, baaki apne aap clear ho jaayega."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:43:03.836Z"
+  },
+  {
+    "verse_id": "1.2",
+    "chapter_number": 1,
+    "verse_number": 2,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "सञ्जय उवाच\n\nदृष्ट्वा तु पाण्डवानीकं व्यूढं दुर्योधनस्तदा।\n\nआचार्यमुपसङ्गम्य राजा वचनमब्रवीत्।।1.2।।\n ",
+    "transliteration": "sañjaya uvācha\ndṛiṣhṭvā tu pāṇḍavānīkaṁ vyūḍhaṁ duryodhanastadā\nāchāryamupasaṅgamya rājā vachanamabravīt\n",
+    "translation_hindi": "।।1.2।। संजय बोले - उस समय वज्रव्यूह-से खड़ी हुई पाण्डव-सेना को देखकर राजा दुर्योधन द्रोणाचार्य के पास जाकर यह वचन बोला।\n ",
+    "translation_english": "Sanjaya said: King Duryodhana, upon seeing the Pandava army in battle array, approached his teacher Drona and said these words.",
+    "scenario": "Arjun sees his senior getting praised and immediately runs to complain to his mentor about unfairness",
+    "lesson_hinglish": "Dar ke samay guru ke paas jaana galat nahi, par nafrat se nahi",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "angry",
+        "text": "Krishna, yeh dekho! Sharma ji ka beta phir award le gaya. Main bhi toh utni mehnat karta hoon. Teacher sirf unhe hi kyon dekhte hain?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Achcha, toh tum apne teacher ke paas complaint karne gaye the?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "frustrated",
+        "text": "Haan! Koi galat baat hai kya? Mere saath anyaay ho raha hai toh bolna chahiye na?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Baat karna theek hai, par dil mein jealousy aur mann mein shikayat lekar jaoge, toh guru bhi dukaan ka customer lagenge. Maddad nahi, ladai hogi."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:43:14.594Z"
+  },
+  {
+    "verse_id": "1.3",
+    "chapter_number": 1,
+    "verse_number": 3,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "पश्यैतां पाण्डुपुत्राणामाचार्य महतीं चमूम्।\n\nव्यूढां द्रुपदपुत्रेण तव शिष्येण धीमता।।1.3।।\n ",
+    "transliteration": "paśhyaitāṁ pāṇḍu-putrāṇām āchārya mahatīṁ chamūm\nvyūḍhāṁ drupada-putreṇa tava śhiṣhyeṇa dhīmatā\n",
+    "translation_hindi": "।।1.3।। हे आचार्य! आपके बुद्धिमान् शिष्य द्रुपदपुत्र धृष्टद्युम्न के द्वारा व्यूहरचना से खड़ी की हुई पाण्डवों की इस बड़ी भारी सेना को देखिये\n ",
+    "translation_english": "Behold, O teacher, this mighty army of the Pandavas, arrayed by the son of Drupada, your intelligent disciple.",
+    "scenario": "Arjun notices his junior at college who he once helped is now outperforming him in academics",
+    "lesson_hinglish": "Jo tumne sikhaya, woh aage badhe — yeh ghamand nahi, khushi ki baat hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Krishna, maine Rohan ko maths tuition di thi. Ab woh mujhse zyada marks la raha hai. Thoda ajeeb lag raha hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Ajeeb kyun? Tum uski madad kiye the na?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Haan par... maine hi to sikhaya tha usko. Ab woh mujhse aage nikal gaya!"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "warm_smile",
+        "text": "Aam ka ped lagaoge to aam hi milega na? Tumne achha sikhaaya, woh aage badha — yeh tumhari safalta hai, haar nahi."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:43:24.993Z"
+  },
+  {
+    "verse_id": "1.4",
+    "chapter_number": 1,
+    "verse_number": 4,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "अत्र शूरा महेष्वासा भीमार्जुनसमा युधि।\n\nयुयुधानो विराटश्च द्रुपदश्च महारथः।।1.4।।\n ",
+    "transliteration": "atra śhūrā maheṣhvāsā bhīmārjuna-samā yudhi\nyuyudhāno virāṭaśhcha drupadaśhcha mahā-rathaḥ\n",
+    "translation_hindi": "।।1.4 -- 1.6।। यहाँ (पाण्डवों की सेना में) बड़े-बड़े शूरवीर हैं, जिनके बहुत बड़े-बड़े धनुष हैं तथा जो युद्ध में भीम और अर्जुनके समान हैं। उनमें युयुधान (सात्यकि), राजा विराट और महारथी द्रुपद भी हैं। धृष्टकेतु और चेकितान तथा पराक्रमी काशिराज भी हैं। पुरुजित् और कुन्तिभोज--ये दोनों भाई तथा मनुष्योंमें श्रेष्ठ शैब्य भी हैं। पराक्रमी युधामन्यु और पराक्रमी उत्तमौजा भी हैं। सुभद्रापुत्र अभिमन्यु और द्रौपदी के पाँचों पुत्र भी हैं। ये सब-के-सब महारथी हैं।\n ",
+    "translation_english": "There (in that army) are heroes, great bowmen, such as Bhima and Arjuna; Yuyudhana, Virata, and Drupada, a mighty warrior;",
+    "scenario": "Arjun feels intimidated seeing others' achievements on social media and feels small in comparison",
+    "lesson_hinglish": "Apni taqat ko pehchaan, doosron ki list bana ke darne se kuch nahi hoga",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, sab dost itne aage badh gaye. Koi CA kar raha, koi achhi naukri mein. Main toh kuch bhi nahi."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tu unki list bana raha hai ya apni taiyaari kar raha hai?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Matlab? Dekh toh raha hoon kitne bade log hain saamne. Darr lagta hai."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Cricket mein bhi bowler batsman ki list nahi banata. Apni ball pe focus karta hai. Tu apni taqat pehchaan, unki taakat gin ke kya hoga?"
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:43:37.633Z"
+  },
+  {
+    "verse_id": "1.5",
+    "chapter_number": 1,
+    "verse_number": 5,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "धृष्टकेतुश्चेकितानः काशिराजश्च वीर्यवान्।\n\nपुरुजित्कुन्तिभोजश्च शैब्यश्च नरपुङ्गवः।।1.5।।\n ",
+    "transliteration": "dhṛiṣhṭaketuśhchekitānaḥ kāśhirājaśhcha vīryavān\npurujit kuntibhojaśhcha śhaibyaśhcha nara-puṅgavaḥ\nyudhāmanyuśhcha vikrānta uttamaujāśhcha vīryavān\n",
+    "translation_hindi": "।।1.4 -- 1.6।। यहाँ (पाण्डवों की सेना में) बड़े-बड़े शूरवीर हैं, जिनके बहुत बड़े-बड़े धनुष हैं तथा जो युद्ध में भीम और अर्जुनके समान हैं। उनमें युयुधान (सात्यकि), राजा विराट और महारथी द्रुपद भी हैं। धृष्टकेतु और चेकितान तथा पराक्रमी काशिराज भी हैं। पुरुजित् और कुन्तिभोज--ये दोनों भाई तथा मनुष्योंमें श्रेष्ठ शैब्य भी हैं। पराक्रमी युधामन्यु और पराक्रमी उत्तमौजा भी हैं। सुभद्रापुत्र अभिमन्यु और द्रौपदी के पाँचों पुत्र भी हैं। ये सब-के-सब महारथी हैं।\n ",
+    "translation_english": "Dhrstaketu, Cekitana, the valiant king of Kasi, Purujit, Kuntibhoja, and Saibya, the best among men;",
+    "scenario": "Arjun feels intimidated before a cricket match seeing the other team's star players",
+    "lesson_hinglish": "Apni team ki taqat ko pehchano, dusron se darne ki zarurat nahi",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, saamne waali team mein kitne bade naam hain! Unke paas school ka sabse best batsman hai, unka captain district level khelta hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Haan, dekha maine. Lekin tumne apni team ki taraf dekha?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Hamare paas bhi achhe khiladi hain, par unke jaise famous toh nahi na?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Beta, shaadi mein mehman ki taraf dekhte reh jaoge toh apne ghar ka khaana thanda ho jayega. Apni team ki taqat pehchano pehle."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:43:48.187Z"
+  },
+  {
+    "verse_id": "1.6",
+    "chapter_number": 1,
+    "verse_number": 6,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "युधामन्युश्च विक्रान्त उत्तमौजाश्च वीर्यवान्।\n\nसौभद्रो द्रौपदेयाश्च सर्व एव महारथाः।।1.6।।\n ",
+    "transliteration": "saubhadro draupadeyāśhcha sarva eva mahā-rathāḥ\n",
+    "translation_hindi": "।।1.4 -- 1.6।। यहाँ (पाण्डवों की सेना में) बड़े-बड़े शूरवीर हैं, जिनके बहुत बड़े-बड़े धनुष हैं तथा जो युद्ध में भीम और अर्जुनके समान हैं। उनमें युयुधान (सात्यकि), राजा विराट और महारथी द्रुपद भी हैं। धृष्टकेतु और चेकितान तथा पराक्रमी काशिराज भी हैं। पुरुजित् और कुन्तिभोज--ये दोनों भाई तथा मनुष्योंमें श्रेष्ठ शैब्य भी हैं। पराक्रमी युधामन्यु और पराक्रमी उत्तमौजा भी हैं। सुभद्रापुत्र अभिमन्यु और द्रौपदी के पाँचों पुत्र भी हैं। ये सब-के-सब महारथी हैं।\n ",
+    "translation_english": "Yudhamanyu, the valiant one, and Uttamaujas, the strong one; and also the son of Subhadra, as well as the sons of Draupadi, all mighty warriors.",
+    "scenario": "Arjun feels sidelined when younger classmates get more attention and praise from teachers",
+    "lesson_hinglish": "Har khiladi ki apni taakat hoti hai, comparison se nahi dekhna",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, mere class mein chhote bachhe hain jo sab kuch achha karte hain. Teacher unhe hi praise karte hain, mujhe koi notice nahi karta."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh lagta hai tumhe yeh uncomfortable feel ho raha hai?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "frustrated",
+        "text": "Haan! Main toh kabhi special nahi hoon. Bas wahi log hamesha champion bante hain."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, cricket team mein har khiladi ka role alag hota hai. Koi Sachin hai, koi Dravid. Sab zaruri hain, sab mahaan hain apni jagah pe."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:43:58.010Z"
+  },
+  {
+    "verse_id": "1.7",
+    "chapter_number": 1,
+    "verse_number": 7,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "अस्माकं तु विशिष्टा ये तान्निबोध द्विजोत्तम।\n\nनायका मम सैन्यस्य संज्ञार्थं तान्ब्रवीमि ते।।1.7।।\n ",
+    "transliteration": "asmākaṁ tu viśhiṣhṭā ye tānnibodha dwijottama\nnāyakā mama sainyasya sanjñārthaṁ tānbravīmi te\n",
+    "translation_hindi": "।।1.7।। हे द्विजोत्तम! हमारे पक्ष में भी जो मुख्य हैं, उनपर भी आप ध्यान दीजिये। आपको याद दिलाने के लिये मेरी सेना के जो नायक हैं, उनको मैं कहता हूँ।\n ",
+    "translation_english": "Know, O best of Brahmanas, those who are important on our side—those who are the commanders of my army. I shall name them to refresh your memory.",
+    "scenario": "Arjun is overwhelmed before his college group project presentation, forgetting his own team's strengths",
+    "lesson_hinglish": "Apni taqat pehchano, phir kisi se bhi nahi darna",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, kal presentation hai aur doosre groups dekh ke dar lag raha hai. Sab bahut achhe lag rahe hain."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Tumhare apne group ke baare mein bhi socha hai kabhi?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Matlab? Mujhe toh bas unki tayyari dikh rahi hai, apni kamzoriyaan yaad aa rahi hain."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Cricket mein bhi pehle apni team ke khiladiyon ki taqat yaad karte hain na? Tab hi khelne ka hausla aata hai. Apne logon ko pehchano."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:44:11.937Z"
+  },
+  {
+    "verse_id": "1.8",
+    "chapter_number": 1,
+    "verse_number": 8,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "भवान्भीष्मश्च कर्णश्च कृपश्च समितिञ्जयः।\n\nअश्वत्थामा विकर्णश्च सौमदत्तिस्तथैव च।।1.8।।\n ",
+    "transliteration": "bhavānbhīṣhmaśhcha karṇaśhcha kṛipaśhcha samitiñjayaḥ\naśhvatthāmā vikarṇaśhcha saumadattis tathaiva cha\n",
+    "translation_hindi": "।।1.8।। आप (द्रोणाचार्य) और पितामह भीष्म तथा कर्ण और संग्रामविजयी कृपाचार्य तथा वैसे ही अश्वत्थामा, विकर्ण और सोमदत्त का पुत्र भूरिश्रवा।\n ",
+    "translation_english": "Yourself, Bhisma, Karna, the victorious Krpa, Asvatthama, Vikarna, and Jayadratha, the son of Somadatta;",
+    "scenario": "Arjun overwhelmed listing all his opponents' strengths before a crucial college election",
+    "lesson_hinglish": "Dar ko naam dene se wo aur bada lagta hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, dekho samne kaun kaun hai — topper Rohan, sports captain Karan, principal ka beta Vikram... sab mere against khade hain!"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Haan, sab achhe naam yaad aa gaye tujhe."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Yaad kyun na aayein? Har ek itna strong hai. Main toh haar hi gaya lagta hai."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Raat mein andhere mein khade ped bhi daanav lagte hain. Subah dekhte hain toh wahi ped hote hain. Naam gin-gin ke apne darr ko paal mat."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:44:22.074Z"
+  },
+  {
+    "verse_id": "1.9",
+    "chapter_number": 1,
+    "verse_number": 9,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "अन्ये च बहवः शूरा मदर्थे त्यक्तजीविताः।\n\nनानाशस्त्रप्रहरणाः सर्वे युद्धविशारदाः।।1.9।।\n ",
+    "transliteration": "anye cha bahavaḥ śhūrā madarthe tyaktajīvitāḥ\nnānā-śhastra-praharaṇāḥ sarve yuddha-viśhāradāḥ\n",
+    "translation_hindi": "।।1.9।। इनके अतिरिक्त बहुत-से शूरवीर हैं, जिन्होंने मेरे लिये अपने जीने की इच्छा का भी त्याग कर दिया है और जो अनेक प्रकार के शस्त्र-अस्त्रों को चलानेवाले हैं तथा जो सब-के-सब युद्धकला में अत्यन्त चतुर हैं।\n ",
+    "translation_english": "And there are many other heroes who are determined to give up their lives for my sake. They are all experts in using manifold missiles and dexterous in battle.",
+    "scenario": "Arjun compares himself to friends who are blindly following family expectations without questioning",
+    "lesson_hinglish": "Jyada log support karte hain, zaroori nahi ki baat sahi ho",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Krishna, mere saare dost apne papa ki dukaan sambhalne ko ready hain. Main akela kyun soch raha hoon ki mujhe kuch aur karna chahiye?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tujhe lagta hai ki jyada log ek taraf hain, toh woh sahi hain?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Par itne saare log galat thodi ho sakte hain? Sab apne ghar walon ki baat maan rahe hain."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Cricket match mein agar poori gallery galat player ko cheer kar rahi ho, toh kya umpire apna faisla badal deta hai? Bheed sach nahi badalti, Arjun."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:44:32.932Z"
+  },
+  {
+    "verse_id": "1.10",
+    "chapter_number": 1,
+    "verse_number": 10,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "अपर्याप्तं तदस्माकं बलं भीष्माभिरक्षितम्।\n\nपर्याप्तं त्विदमेतेषां बलं भीमाभिरक्षितम्।।1.10।।\n ",
+    "transliteration": "aparyāptaṁ tadasmākaṁ balaṁ bhīṣhmābhirakṣhitam\nparyāptaṁ tvidameteṣhāṁ balaṁ bhīmābhirakṣhitam\n",
+    "translation_hindi": "।।1.10।। वह हमारी सेना पाण्डवों पर विजय करने में अपर्याप्त है, असमर्थ है; क्योंकि उसके संरक्षक (उभयपक्षपाती) भीष्म हैं। परन्तु इन पाण्डवों की सेना हमारे पर विजय करने में पर्याप्त है, समर्थ है; क्योंकि इसके संरक्षक (निजसेनापक्षपाती) भीमसेन हैं।\n ",
+    "translation_english": "Our force is inadequate, guarded by Bhisma, while their force is adequate, guarded by Bhima.",
+    "scenario": "Arjun feels overwhelmed comparing his small coaching batch to his friend's big college resources before exam",
+    "lesson_hinglish": "Apni taakat ko kamzor mat samjho, dusre ko dekh kar",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, mere paas toh sirf chhoti si library hai padhne ko. Dost ke college mein toh poora infrastructure hai. Main kaise jeetunga exam mein?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tumhe lagta hai unki sena zyada mazboot hai?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Haan! Unke paas sab kuch hai, mere paas kuch nahi. Main toh haar hi jaunga."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, chhota dukaan bhi bade mall se zyada kamaa leta hai agar dil se kaam kare. Apni taakat ko unki taakat se mat naap."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:44:43.400Z"
+  },
+  {
+    "verse_id": "1.11",
+    "chapter_number": 1,
+    "verse_number": 11,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "अयनेषु च सर्वेषु यथाभागमवस्थिताः।\n\nभीष्ममेवाभिरक्षन्तु भवन्तः सर्व एव हि।।1.11।।\n ",
+    "transliteration": "ayaneṣhu cha sarveṣhu yathā-bhāgamavasthitāḥ\nbhīṣhmamevābhirakṣhantu bhavantaḥ sarva eva hi\n",
+    "translation_hindi": "।।1.11।। आप सब-के-सब लोग सभी मोर्चों पर अपनी-अपनी जगह दृढ़ता से स्थित रहते हुए ही पितामह भीष्म की चारों ओर से रक्षा करें।\n ",
+    "translation_english": "Therefore, all of you, taking your places firmly in your respective divisions, should guard Bhisma at all costs.",
+    "scenario": "Arjun's college project group is chaotic - everyone wants to lead, no one supporting the team captain",
+    "lesson_hinglish": "Sabka apna role nibhaana zaroori hai, sab leader banne se kaam nahi hota",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, hamare group mein sabhi apna idea push kar rahe hain. Captain ko koi support nahi kar raha, bas sabko credit chahiye."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Aur project ka kya haal hai?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "frustrated",
+        "text": "Bilkul bekar. Deadline aa gayi, kaam adhura pada hai. Sab apne-apne mein hi lage hain."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Cricket team mein sabhi captain nahi ban sakte. Ek wicketkeeper bane, ek fielder. Apni jagah pe khade raho, captain ko support karo — team tabhi jeetegi."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:44:54.104Z"
+  },
+  {
+    "verse_id": "1.12",
+    "chapter_number": 1,
+    "verse_number": 12,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "तस्य संजनयन्हर्षं कुरुवृद्धः पितामहः।\n\nसिंहनादं विनद्योच्चैः शङ्खं दध्मौ प्रतापवान्।।1.12।।\n ",
+    "transliteration": "tasya sañjanayan harṣhaṁ kuru-vṛiddhaḥ pitāmahaḥ\nsiṁha-nādaṁ vinadyochchaiḥ śhaṅkhaṁ dadhmau pratāpavān\n",
+    "translation_hindi": "।।1.12।। दुर्योधन के हृदय में हर्ष उत्पन्न करते हुए कुरुवृद्ध प्रभावशाली पितामह भीष्म ने सिंह के समान गरज कर जोर से शंख बजाया।\n ",
+    "translation_english": "Then the valiant grandsire Bhisma, the senior-most of the Kuru clan, roared like a lion and blew his conch with the intention of cheering up Duryodhana.",
+    "scenario": "Arjun feels awkward when his relatives publicly praise him at family gatherings to make him feel better",
+    "lesson_hinglish": "Sahi support bhi galat waqt pe diya toh ulta asar hota hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Krishna, shaadi mein sab relatives mere saamne chhote bhai ko daant rahe the. Mujhe support karne ke liye. Par mujhe achha nahi laga."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Kyun? Tere paksh mein toh the log."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Haan, par bhai aur bura feel karne laga. Aur ghar ka mahol aur tight ho gaya."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekho Arjun, jaise besure bajne wale shankh se fauj mein josh nahi, confusion aati hai — waise hi galat tareeke ka support bhi rishte ko aur bigaad deta hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:45:05.800Z"
+  },
+  {
+    "verse_id": "1.13",
+    "chapter_number": 1,
+    "verse_number": 13,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "ततः शङ्खाश्च भेर्यश्च पणवानकगोमुखाः।\n\nसहसैवाभ्यहन्यन्त स शब्दस्तुमुलोऽभवत्।।1.13।।\n ",
+    "transliteration": "tataḥ śhaṅkhāśhcha bheryaśhcha paṇavānaka-gomukhāḥ\nsahasaivābhyahanyanta sa śhabdastumulo ’bhavat\n",
+    "translation_hindi": "।।1.13।। उसके बाद शंख, भेरी (नगाड़े), ढोल, मृदङ्ग और नरसिंघे बाजे एक साथ बज उठे। उनका वह शब्द बड़ा भयंकर हुआ।\n ",
+    "translation_english": "Then suddenly conchs, kettle drums, trumpets, tabors, and blow horns blared forth, and the sound was terrific.",
+    "scenario": "College fest mein dusre college waalon ka dhoom-dhaam dekh kar ghabra jaana",
+    "lesson_hinglish": "Saamne waale ka shor dekh kar apni tayyari mat bhool",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, kal hamare college ka cricket match hai. Saamne waali team itna bada show kar rahi hai — naye bat, jerseys, practice videos social media pe!"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Haan, dekha maine. Tumhe dar lag raha hai kya?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Dar nahi, par unka itna dhoom-dhaam dekh kar lagta hai hum kuch nahi hain. Kaise focus karun apne game pe?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, shaadi mein band-baaja jitna bada ho, zaruri nahi dulha utna hi accha ho. Unka shor unka hai, tumhari tayyari tumhari. Apne kaam pe dhyaan rakho."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:45:17.165Z"
+  },
+  {
+    "verse_id": "1.14",
+    "chapter_number": 1,
+    "verse_number": 14,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "ततः श्वेतैर्हयैर्युक्ते महति स्यन्दने स्थितौ।\n\nमाधवः पाण्डवश्चैव दिव्यौ शङ्खौ प्रदध्मतुः।।1.14।।\n ",
+    "transliteration": "tataḥ śhvetairhayairyukte mahati syandane sthitau\nmādhavaḥ pāṇḍavaśhchaiva divyau śhaṅkhau pradadhmatuḥ\n",
+    "translation_hindi": "।।1.14।। उसके बाद सफेद घोड़ों से युक्त महान् रथ पर बैठे हुए लक्ष्मीपति भगवान् श्रीकृष्ण और पाण्डुपुत्र अर्जुन ने दिव्य शंखों को बड़े जोर से बजाया।\n ",
+    "translation_english": "Then Sri Krishna and Arjuna, stationed in their great chariot yoked with white horses, blew their divine conchs.",
+    "scenario": "Arjun is nervous before his college fest performance, wondering if he should announce his participation or stay quiet",
+    "lesson_hinglish": "Apne iraade ko duniya ke saamne rakh dena hi asli tayyari hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, kal college fest mein mera dance hai. Sab dost bol rahe hain announce kar, lekin main soch raha hoon chup chap perform kar loon?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Kya baat hai, tayyari toh puri kar li hai na?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Haan, lekin agar announce kiya aur phir kuch galat ho gaya toh? Log mazaak banayenge."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekh Arjun, jab mandir mein ghanti bajti hai toh sabko pata chal jaata hai — pooja shuru ho gayi. Apne iraade pe yakeen hai, toh duniya ko batane mein kya darr?"
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:45:28.123Z"
+  },
+  {
+    "verse_id": "1.15",
+    "chapter_number": 1,
+    "verse_number": 15,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "पाञ्चजन्यं हृषीकेशो देवदत्तं धनंजयः।\n\nपौण्ड्रं दध्मौ महाशङ्खं भीमकर्मा वृकोदरः।।1.15।।\n ",
+    "transliteration": "pāñchajanyaṁ hṛiṣhīkeśho devadattaṁ dhanañjayaḥ\npauṇḍraṁ dadhmau mahā-śhaṅkhaṁ bhīma-karmā vṛikodaraḥ\n",
+    "translation_hindi": "।।1.15।। अन्तर्यामी भगवान् श्रीकृष्ण ने पाञ्चजन्य नामक तथा धनञ्जय अर्जुन ने देवदत्त नामक शंख बजाया; और भयानक कर्म करनेवाले वृकोदर भीम ने पौण्ड्र नामक महाशंख बजाया।\n ",
+    "translation_english": "Sri Krishna blew his conch, Pancajanya, Arjuna his Devadatta, and Bhima of terrible deeds blew his great conch, Paundra.",
+    "scenario": "Arjun is nervous before a college cricket match final, worried about how he'll perform",
+    "lesson_hinglish": "Sahi waqt par apna naam pukaarna hi asli himmat hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, kal final match hai. Saamne wale bahut strong hain. Main kya karun agar dar lag raha ho?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Dar toh saamne walon ko bhi lag raha hoga, Arjun."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Toh phir main kaise dikhaaun ki main taiyaar hoon? Ki mujhe vishwaas hai?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Jaise shaadi mein band bajaake baraat ka elaan hota hai, waise hi maidan mein apni taiyaari ka elaan karna padta hai. Shankh bajao!"
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:45:38.263Z"
+  },
+  {
+    "verse_id": "1.16",
+    "chapter_number": 1,
+    "verse_number": 16,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "अनन्तविजयं राजा कुन्तीपुत्रो युधिष्ठिरः।\n\nनकुलः सहदेवश्च सुघोषमणिपुष्पकौ।।1.16।।\n ",
+    "transliteration": "anantavijayaṁ rājā kuntī-putro yudhiṣhṭhiraḥ\nnakulaḥ sahadevaśhcha sughoṣha-maṇipuṣhpakau\n",
+    "translation_hindi": "।।1.16।। कुन्तीपुत्र राजा युधिष्ठिर ने अनन्तविजय नामक शंख बजाया तथा नकुल और सहदेव ने सुघोष और मणिपुष्पक नामक शंख बजाये।\n ",
+    "translation_english": "King Yudhisthira, the son of Kunti, blew his conch, Anantavijaya, and Nakula and Sahadeva blew their conchs, Sughosa and Manipuspaka.",
+    "scenario": "Arjun feels small when his siblings or cousins get praised loudly while his own achievements go unnoticed",
+    "lesson_hinglish": "Har kisi ki apni awaaz hai, sabka yogdaan zaroori hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, ghar mein sab bhaiya-behen ki tarif karte hain. Meri mehnat koi notice hi nahi karta. Main chhota hi reh gaya."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tujhe lagta hai ki bade kaam waale hi zaroori hain?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Haan na! Yuddhisthir bhaiya ka shankh sabse pehle suna, phir Nakul-Sahadev ka. Main toh bas ek hun."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, baraat mein dhol bhi bajta hai, shehnai bhi. Har awaaz ki apni jagah hai. Saath mein hi sangeet banta hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:45:49.013Z"
+  },
+  {
+    "verse_id": "1.17",
+    "chapter_number": 1,
+    "verse_number": 17,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "काश्यश्च परमेष्वासः शिखण्डी च महारथः।\n\nधृष्टद्युम्नो विराटश्च सात्यकिश्चापराजितः।।1.17।।\n ",
+    "transliteration": "kāśhyaśhcha parameṣhvāsaḥ śhikhaṇḍī cha mahā-rathaḥ\ndhṛiṣhṭadyumno virāṭaśhcha sātyakiśh chāparājitaḥ\n",
+    "translation_hindi": "।।1.17 -- 1.18।। हे राजन्! श्रेष्ठ धनुषवाले काशिराज और महारथी शिखण्डी तथा धृष्टद्युम्न एवं राजा विराट और अजेय सात्यकि, राजा द्रुपद और द्रौपदी के पाँचों पुत्र तथा लम्बी-लम्बी भुजाओंवाले सुभद्रा-पुत्र अभिमन्यु - इन सभी ने सब ओर से अलग-अलग (अपने-अपने) शंख बजाये।\n ",
+    "translation_english": "And the King of Kasi, the supreme bowman, Sikandi the mighty warrior, Dhrstadyumna, and Virata; and Satyaki, the invincible;",
+    "scenario": "Arjun feels intimidated seeing everyone else's achievements and talents at a college fest",
+    "lesson_hinglish": "Duniya badi hai, har kisi mein kuch na kuch khaas hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, college fest mein dekha — yeh singing mein best, yeh debate mein champ, yeh sports ka hero. Main kuch bhi nahi hoon."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tumne sabki khubiyan dekh liin. Achhi baat hai."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Achhi baat? Main toh dar gaya hoon. Itne talented log hain, main kahaan khada hoon?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Ek shaadi mein baraati bhi hote hain, gaane waale bhi, khaana pakane waale bhi. Sab zaruri hain. Duniya mein har koi apni jagah rakhta hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:45:59.670Z"
+  },
+  {
+    "verse_id": "1.18",
+    "chapter_number": 1,
+    "verse_number": 18,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "द्रुपदो द्रौपदेयाश्च सर्वशः पृथिवीपते।\n\nसौभद्रश्च महाबाहुः शङ्खान्दध्मुः पृथक्पृथक्।।1.18।।\n ",
+    "transliteration": "drupado draupadeyāśhcha sarvaśhaḥ pṛithivī-pate\nsaubhadraśhcha mahā-bāhuḥ śhaṅkhāndadhmuḥ pṛithak pṛithak\n",
+    "translation_hindi": "।।1.17 -- 1.18।। हे राजन्! श्रेष्ठ धनुषवाले काशिराज और महारथी शिखण्डी तथा धृष्टद्युम्न एवं राजा विराट और अजेय सात्यकि, राजा द्रुपद और द्रौपदी के पाँचों पुत्र तथा लम्बी-लम्बी भुजाओंवाले सुभद्रा-पुत्र अभिमन्यु - इन सभी ने सब ओर से अलग-अलग (अपने-अपने) शंख बजाये।\n ",
+    "translation_english": "Drupada and the sons of Draupadi, as well as the strong-armed son of Subhadra—all, O King, blew their respective conchs again and again.",
+    "scenario": "Arjun feels overshadowed when his classmates all perform well in the inter-college competition",
+    "lesson_hinglish": "Sabki apni awaaz honi zaroori hai, tabhi sangeet banta hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, college competition mein sabne bahut accha kiya. Meri awaaz toh kho gayi bheed mein. Kya fayda tha?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tu sochta hai ki teri mehnat bekar gayi kyunki aur bhi log saath the?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Haan, ek hi awaaz sunai deti na? Itne sab milkar toh... matlab kuch special nahi raha."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Shaadi mein ek dhol bajta hai ya teen? Baraat ki shaan tab hai jab har shankh apni dhun mein baje. Sangeet bheed se nahi, sabki awaaz se banta hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:46:11.131Z"
+  },
+  {
+    "verse_id": "1.19",
+    "chapter_number": 1,
+    "verse_number": 19,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "स घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत्।\n\nनभश्च पृथिवीं चैव तुमुलो व्यनुनादयन्।।1.19।।\n ",
+    "transliteration": "sa ghoṣho dhārtarāṣhṭrāṇāṁ hṛidayāni vyadārayat\nnabhaśhcha pṛithivīṁ chaiva tumulo nunādayan\n",
+    "translation_hindi": "।।1.19।। पाण्डव-सेना के शंखों के उस भयंकर शब्द ने आकाश और पृथ्वी को भी गुँजाते हुए अन्यायपूर्वक राज्य हड़पनेवाले दुर्योधन आदि के हृदय विदीर्ण कर दिये।\n ",
+    "translation_english": "And that tumultuous uproar, reverberating through heaven and earth, rent the hearts of Dhrtarastra's sons.",
+    "scenario": "Arjun's younger sister boldly speaks up against unfair treatment at a family gathering, shocking everyone",
+    "lesson_hinglish": "Sahi baat ki awaaz sabse zyada galat karne walon ko hilati hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "surprised",
+        "text": "Krishna, meri behan ne kal family mein khul ke bol diya ki ladkiyon ke saath alag vyavhaar galat hai. Sab chup ho gaye!"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "gentle_smile",
+        "text": "Aur jinhe apni galti pata thi, unka kya haal hua?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "thinking",
+        "text": "Woh sabse zyada uncomfortable lage. Par yeh awaaz itni asardaar kyun hoti hai Krishna?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Jaise mandir ki ghanti sabko sunai deti hai, par chor ka dil sabse zyada dhadakta hai. Sach ki awaaz unhe sabse zyada hilati hai jinhe pata hai ki galat kya kar rahe hain."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:46:23.222Z"
+  },
+  {
+    "verse_id": "1.20",
+    "chapter_number": 1,
+    "verse_number": 20,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "अथ व्यवस्थितान् दृष्ट्वा धार्तराष्ट्रान्कपिध्वजः।\n\nप्रवृत्ते शस्त्रसंपाते धनुरुद्यम्य पाण्डवः।।1.20।।\n ",
+    "transliteration": "atha vyavasthitān dṛiṣhṭvā dhārtarāṣhṭrān kapi-dhwajaḥ\npravṛitte śhastra-sampāte dhanurudyamya pāṇḍavaḥ\nhṛiṣhīkeśhaṁ tadā vākyam idam āha mahī-pate\n",
+    "translation_hindi": "।।1.20।। हे महीपते! धृतराष्ट्र! अब शस्त्रों के चलने की तैयारी हो ही रही थी कि उस समय अन्यायपूर्वक राज्य को धारण करनेवाले राजाओं और उनके साथियों को व्यवस्थितरूप से सामने खड़े हुए देखकर कपिध्वज पाण्डुपुत्र अर्जुन ने अपना गाण्डीव धनुष उठा लिया और अन्तर्यामी भगवान् श्रीकृष्ण से ये वचन बोले।\n ",
+    "translation_english": "Then Arjuna, whose banner crest was Hanuman, on beholding the sons of Dhrtarastra arrayed, took up his bow, while missiles were beginning to fly.",
+    "scenario": "Arjun finally decides to face a difficult family confrontation he's been avoiding",
+    "lesson_hinglish": "Mushkil saamne ho toh himmat baandh, soch-vichaar baad mein",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, ab tak toh main soch raha tha... par ab papa saamne baithe hain. Dil zor se dhadak raha hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Haan, socha bahut tune. Par ab waqt aa gaya hai na?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Toh kya ab sochna band kar doon? Bas bol doon jo bolna hai?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Jab match shuru ho jaaye, tab practice ki baatein nahi karte. Dhanusha utha liya hai toh ab teer chalaana hi hoga."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:46:33.494Z"
+  },
+  {
+    "verse_id": "1.21",
+    "chapter_number": 1,
+    "verse_number": 21,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "अर्जुन उवाच\n\nहृषीकेशं तदा वाक्यमिदमाह महीपते।\n\nसेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत।।1.21।।\n ",
+    "transliteration": "arjuna uvācha\nsenayor ubhayor madhye rathaṁ sthāpaya me ’chyuta\n",
+    "translation_hindi": "।।1.21 -- 1.22।। अर्जुन बोले - हे अच्युत! दोनों सेनाओं के मध्य में मेरे रथ को आप तब तक खड़ा कीजिये, जब तक मैं युद्धक्षेत्र में खड़े हुए इन युद्ध की इच्छावालों को देख न लूँ कि इस युद्धरूप उद्योग में मुझे किन-किन के साथ युद्ध करना योग्य है।\n ",
+    "translation_english": "And he spoke, O Lord of the Earth, these words to Sri Krishna: Arjuna said, “Draw up my chariot, O Krishna, between the two armies.",
+    "scenario": "Arjun wants to see exactly what he's up against before making a big decision about college stream or career choice",
+    "lesson_hinglish": "Faisla lene se pehle, sthiti ko poori tarah samajh lo",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, yeh college ka stream choose karna hai. Science loon ya commerce — pehle main dekhna chahta hoon ki kya aayega aage?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh dekh le poori tarah. Galat nahi hai yeh sochna."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Par log kehte hain jaldi decide kar lo, itna mat socho. Main galat kar raha hoon kya?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Khet mein beej baate se pehle zameen dekhna zaroori hai na? Faisla lene se pehle sthiti samajhna buddimani hai, kamzori nahi."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:46:43.540Z"
+  },
+  {
+    "verse_id": "1.22",
+    "chapter_number": 1,
+    "verse_number": 22,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "यावदेतान्निरीक्षेऽहं योद्धुकामानवस्थितान्।\n\nकैर्मया सह योद्धव्यमस्मिन्रणसमुद्यमे।।1.22।।\n ",
+    "transliteration": "yāvadetān nirīkṣhe ’haṁ yoddhu-kāmān avasthitān\nkairmayā saha yoddhavyam asmin raṇa-samudyame\n",
+    "translation_hindi": "।।1.21 -- 1.22।। अर्जुन बोले - हे अच्युत! दोनों सेनाओं के मध्य में मेरे रथ को आप तब तक खड़ा कीजिये, जब तक मैं युद्धक्षेत्र में खड़े हुए इन युद्ध की इच्छावालों को देख न लूँ कि इस युद्धरूप उद्योग में मुझे किन-किनके साथ युद्ध करना योग्य है।\n ",
+    "translation_english": "So that I may have a good look at those who are standing, eager to fight, and know with whom I must fight in this enterprise of war.",
+    "scenario": "Arjun wants to clearly understand the full challenge before making any big decision",
+    "lesson_hinglish": "Koi bhi faisla lene se pehle, poori sacchai dekh lo",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, iss badi pareeksha se pehle mujhe sab kuch dekhna hai. Mujhe samajhna hai ki kiske saath khada hona padega, kisse saamna hoga."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Theek keh rahe ho Arjun. Jaanna zaroori hai."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "questioning",
+        "text": "Par itni der kyun? Seedha shuru kyun nahi kar dete?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Khet me hal chalane se pehle zameen ko dekh lete hain na? Poori sacchai samajh ke hi koi bada kadam uthana chahiye, Arjun."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:46:53.425Z"
+  },
+  {
+    "verse_id": "1.23",
+    "chapter_number": 1,
+    "verse_number": 23,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "योत्स्यमानानवेक्षेऽहं य एतेऽत्र समागताः।\n\nधार्तराष्ट्रस्य दुर्बुद्धेर्युद्धे प्रियचिकीर्षवः।।1.23।।\n ",
+    "transliteration": "yotsyamānān avekṣhe ’haṁ ya ete ’tra samāgatāḥ\ndhārtarāṣhṭrasya durbuddher yuddhe priya-chikīrṣhavaḥ\n",
+    "translation_hindi": "।।1.23।। दुष्टबुद्धि दुर्योधन का युद्ध में प्रिय करने की इच्छावाले जो ये राजालोग इस सेना में आये हुए हैं, युद्ध करने को उतावले हुए इन सबको मैं देख लूँ।\n ",
+    "translation_english": "I wish to see those gathered here ready to fight in this battle in order to please the evil-minded son of Dhrtarashtra.",
+    "scenario": "Arjun feels anxious before college fest, worried about who will compete against him and why",
+    "lesson_hinglish": "Samne wale ki niyat jaanne se apni tayyari pakki hoti hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, kal college fest hai. Main dekhna chahta hoon kaun kaun compete kar raha hai. Kya sab mere khilaaf hain?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Jaanna chahte ho ki samne wale ki niyat kya hai?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Haan! Kyunki mujhe lagta hai kuch log sirf meri taang kheenchne aaye hain, sachchi pratiyogita ke liye nahi."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Bilkul sahi. Jaise cricket match se pehle fielding placement dekhte hain, waise hi samajhna zaroori hai — kaun tumhare saath hai, kaun khilaaf. Tayyari tab mazboot hoti hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:47:06.326Z"
+  },
+  {
+    "verse_id": "1.24",
+    "chapter_number": 1,
+    "verse_number": 24,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "संजय उवाच\n\nएवमुक्तो हृषीकेशो गुडाकेशेन भारत।\n\nसेनयोरुभयोर्मध्ये स्थापयित्वा रथोत्तमम्।।1.24।।\n ",
+    "transliteration": "sañjaya uvācha\nevam ukto hṛiṣhīkeśho guḍākeśhena bhārata\nsenayor ubhayor madhye sthāpayitvā rathottamam\n",
+    "translation_hindi": "।।1.24 -- 1.25।। संजय बोले - हे भरतवंशी राजन्! निद्राविजयी अर्जुन के द्वारा इस तरह कहने पर अन्तर्यामी भगवान् श्रीकृष्ण ने दोनों सेनाओं के मध्यभाग में पितामह भीष्म और आचार्य द्रोण के सामने तथा सम्पूर्ण राजाओं के सामने श्रेष्ठ रथ को खड़ा करके इस तरह कहा कि 'हे पार्थ! इन इकट्ठे हुए कुरुवंशियोंको देख'।\n ",
+    "translation_english": "Sanjaya said: Thus addressed by Arjuna, Sri Krishna drew up the best of chariots between the two armies, in full view of Bhisma, Drona, and all the other kings, O Dhrtarastra. He then said, \"O Arjuna, behold these assembled Kauravas.\"",
+    "scenario": "A young person hesitates to confront uncomfortable family truth during an important conversation",
+    "lesson_hinglish": "Sach se munh mod ke koi faisla nahi hota, pehle dekhna padta hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, Papa se baat karni hai property ke baare mein. Par chacha-chachi saamne bैठे hain. Mujhse nahi hoga yeh sab."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh kya karoge? Bhaag jaoge?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Nahi par... sab ke saamne itni badi baat? Mushkil hai dekhna sab kuch."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Doctor operation se pehle zakham ko dhakta nahi, khol ke dekhta hai. Faisla lena hai toh sacchai ko aankhon mein utaarna padega."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:47:17.078Z"
+  },
+  {
+    "verse_id": "1.25",
+    "chapter_number": 1,
+    "verse_number": 25,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम्।\n\nउवाच पार्थ पश्यैतान्समवेतान्कुरूनिति।।1.25।।\n ",
+    "transliteration": "bhīṣhma-droṇa-pramukhataḥ sarveṣhāṁ cha mahī-kṣhitām\nuvācha pārtha paśhyaitān samavetān kurūn iti\n",
+    "translation_hindi": "।।1.24 -- 1.25।। संजय बोले - हे भरतवंशी राजन्! निद्राविजयी अर्जुन के द्वारा इस तरह कहने पर अन्तर्यामी भगवान् श्रीकृष्ण ने दोनों सेनाओं के मध्यभाग में पितामह भीष्म और आचार्य द्रोण के सामने तथा सम्पूर्ण राजाओं के सामने श्रेष्ठ रथको खड़ा करके इस तरह कहा कि 'हे पार्थ! इन इकट्ठे हुए कुरुवंशियोंको देख'।\n ",
+    "translation_english": "Sanjaya said: Thus addressed by Arjuna, Sri Krishna drew up the best of chariots between the two armies, in full view of Bhisma, Drona, and all the other kings, O Dhrtarastra. He then said, \"O Arjuna, behold these assembled Kauravas.\"",
+    "scenario": "Arjun avoiding a difficult conversation with his friend who betrayed him, scared to face the truth",
+    "lesson_hinglish": "Sach se munh mod na sake, dekh lena zaroori hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, kal se mere dost ko dekh kar raasta badal deta hoon. Usne jo kiya... usse saamne kaise dekhu?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Bhagna aasan hai Arjun. Par kabhi kabhi dekhna hi pehla kadam hota hai."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Matlab? Bas dekhne se kya hoga?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Jab tak khet mein khade ho kar fasal nahi dekhoge, kaatni kaise shuru karoge? Saamna karna, samajhna ka pehla kadam hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:47:28.240Z"
+  },
+  {
+    "verse_id": "1.26",
+    "chapter_number": 1,
+    "verse_number": 26,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "तत्रापश्यत्स्थितान्पार्थः पितृ़नथ पितामहान्।\n\nआचार्यान्मातुलान्भ्रातृ़न्पुत्रान्पौत्रान्सखींस्तथा।।1.26।।\n ",
+    "transliteration": "tatrāpaśhyat sthitān pārthaḥ pitṝīn atha pitāmahān\nāchāryān mātulān bhrātṝīn putrān pautrān sakhīṁs tathā\nśhvaśhurān suhṛidaśh chaiva senayor ubhayor api\n",
+    "translation_hindi": "।।1.26।। उसके बाद पृथानन्दन अर्जुनने उन दोनों ही सेनाओंमें स्थित पिताओंको, पितामहोंको, आचार्योंको, मामाओंको, भाइयोंको, पुत्रोंको, पौत्रोंको तथा मित्रोंको, ससुरोंको और सुहृदोंको भी देखा।\n ",
+    "translation_english": "Then, as Arjuna looked on, he saw standing there fathers, grandfathers, teachers, uncles, brothers, sons, grandsons, and comrades.",
+    "scenario": "Arjun facing relatives at a family shaadi where both sides of a family dispute are present",
+    "lesson_hinglish": "Jab apne hi apne ke saamne khade ho, tab sabse badi pareshan shuru hoti hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, shaadi mein aaya tha khushi se. Par yahan sab rishtedaar do groups mein bante dikh rahe hain. Papa ke bhai, mama, chacha—sab alag alag taraf."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Dekh raha hai na saamne? Kya dikh raha hai tujhe?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Wahi toh! Apne hi log... par beech mein deewar si hai. Mujhe samajh nahi aa raha main kahan khada rahun."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, sabse mushkil jung wahi hai jahan dono taraf apne hi khade ho. Yeh asli pariksha ka pehla kadam hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:47:40.217Z"
+  },
+  {
+    "verse_id": "1.27",
+    "chapter_number": 1,
+    "verse_number": 27,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "श्वशुरान्सुहृदश्चैव सेनयोरुभयोरपि।\n\nतान्समीक्ष्य स कौन्तेयः सर्वान्बन्धूनवस्थितान्।।1.27।।\n ",
+    "transliteration": "tān samīkṣhya sa kaunteyaḥ sarvān bandhūn avasthitān\nkṛipayā parayāviṣhṭo viṣhīdann idam abravīt\n",
+    "translation_hindi": "।।1.27।। अपनी-अपनी जगह पर स्थित उन सम्पूर्ण बान्धवों को देखकर वे कुन्तीनन्दन अर्जुन अत्यन्त कायरता से युक्त होकर विषाद करते हुए ये वचन बोले।\n ",
+    "translation_english": "Fathers-in-law and dear friends in both armies, when Arjuna saw all these kinsmen arrayed,",
+    "scenario": "Arjun is paralyzed seeing relatives at a family function where he must take a tough stand",
+    "lesson_hinglish": "Apne logon ko dekhkar kamzor pad jaana, zaroori kaam bigaad deta hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, papa ne mujhe ghar ka batwara karna hai... par saamne chacha, bua, sab khade hain. Kaise unke saamne baat karun?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Samajh sakta hoon Arjun. Apne log saamne ho toh himmat kamzor pad jaati hai."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Toh kya karun? Ye log mere apne hain... inke saamne kaise khada rahunga?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, khet ki mishri todne mein mamta aaye toh fasal hi barbaad ho jaayegi. Rishton ki izzat karke bhi, zaroori faisla lena padta hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:47:51.280Z"
+  },
+  {
+    "verse_id": "1.28",
+    "chapter_number": 1,
+    "verse_number": 28,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "अर्जुन उवाच\n\nकृपया परयाऽऽविष्टो विषीदन्निदमब्रवीत्।\n\nदृष्ट्वेमं स्वजनं कृष्ण युयुत्सुं समुपस्थितम्।।1.28।।\n ",
+    "transliteration": "arjuna uvācha\ndṛiṣhṭvemaṁ sva-janaṁ kṛiṣhṇa yuyutsuṁ samupasthitam\n",
+    "translation_hindi": "।।1.28 -- 1.30।। अर्जुन बोले - हे कृष्ण! युद्ध की इच्छावाले इस कुटुम्ब-समुदाय को अपने सामने उपस्थित देखकर मेरे अङ्ग शिथिल हो रहे हैं और मुख सूख रहा है तथा मेरे शरीर में कँपकँपी आ रही है एवं रोंगटे खड़े हो रहे हैं। हाथ से गाण्डीव धनुष गिर रहा है और त्वचा भी जल रही है। मेरा मन भ्रमित-सा हो रहा है और मैं खड़े रहने में भी असमर्थ हो रहा हूँ।\n ",
+    "translation_english": "He was filled with deep compassion and said these words in despair:",
+    "scenario": "Arjun feels paralyzed seeing his own family members ready to fight against him in a conflict",
+    "lesson_hinglish": "Jimmedaari bhari hoti hai, par kaanpne se kaam nahi hota",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, dekho saamne! Mere apne log hi khade hain. Haath kaanp rahe hain, munh sukh raha hai. Yeh kaise karunga?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Haan Arjun, samajh sakta hoon. Apno ke saamne khade hona sabse mushkil hota hai."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Toh phir main kya karun? Dil toh keh raha hai sab chhod du, bhaag jaun yahaan se."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, khet mein hal chalane se pehle kisaan bhi ghabraa jaata hai. Par hal pakadna toh padta hai na? Darr sahi hai, par khada toh rehna padega."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:48:03.882Z"
+  },
+  {
+    "verse_id": "1.29",
+    "chapter_number": 1,
+    "verse_number": 29,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "सीदन्ति मम गात्राणि मुखं च परिशुष्यति।\n\nवेपथुश्च शरीरे मे रोमहर्षश्च जायते।।1.29।।\n ",
+    "transliteration": "sīdanti mama gātrāṇi mukhaṁ cha pariśhuṣhyati\nvepathuśh cha śharīre me roma-harṣhaśh cha jāyate\n",
+    "translation_hindi": "।।1.28 -- 1.30।। अर्जुन बोले - हे कृष्ण! युद्ध की इच्छावाले इस कुटुम्ब-समुदाय को अपने सामने उपस्थित देखकर मेरे अङ्ग शिथिल हो रहे हैं और मुख सूख रहा है तथा मेरे शरीर में कँपकँपी आ रही है एवं रोंगटे खड़े हो रहे हैं। हाथ से गाण्डीव धनुष गिर रहा है और त्वचा भी जल रही है। मेरा मन भ्रमित-सा हो रहा है और मैं खड़े रहने में भी असमर्थ हो रहा हूँ।\n ",
+    "translation_english": "My limbs have weakened, my mouth has become parched, my body is trembling, and my hairs are standing on end.",
+    "scenario": "Student freezes completely before board exam — body shaking, can't even hold pen",
+    "lesson_hinglish": "Dar ke symptoms dekhna zaroori hai, ignore nahi karna",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, kal exam hai par haath kaanp rahe hain, muh sukh raha hai. Body hi saath nahi de rahi, pen bhi pakad nahi paa raha!"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Haan, main dekh raha hoon. Sharir sach bol raha hai tumhara."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Matlab? Yeh toh bas ghabrahat hai na, ignore kar doon?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Nahi Arjun. Jab bukhar aata hai toh sharir keh raha hota hai kuch theek nahi. Yeh kaanpna bhi signal hai — sunna padega, samajhna padega."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:48:14.441Z"
+  },
+  {
+    "verse_id": "1.30",
+    "chapter_number": 1,
+    "verse_number": 30,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "गाण्डीवं स्रंसते हस्तात्त्वक्चैव परिदह्यते।\n\nन च शक्नोम्यवस्थातुं भ्रमतीव च मे मनः।।1.30।।\n ",
+    "transliteration": "gāṇḍīvaṁ sraṁsate hastāt tvak chaiva paridahyate\nna cha śhaknomy avasthātuṁ bhramatīva cha me manaḥ\n",
+    "translation_hindi": "।।1.28 -- 1.30।। अर्जुन बोले - हे कृष्ण! युद्ध की इच्छावाले इस कुटुम्ब-समुदाय को अपने सामने उपस्थित देखकर मेरे अङ्ग शिथिल हो रहे हैं और मुख सूख रहा है तथा मेरे शरीर में कँपकँपी आ रही है एवं रोंगटे खड़े हो रहे हैं। हाथ से गाण्डीव धनुष गिर रहा है और त्वचा भी जल रही है। मेरा मन भ्रमित-सा हो रहा है और मैं खड़े रहने में भी असमर्थ हो रहा हूँ।\n ",
+    "translation_english": "The bow Gandiva slips from my hand and my skin is burning. I can no longer stand. My mind seems to be reeling.",
+    "scenario": "Board exam hall mein panic attack — blank ho gaya, haath kaanp rahe hain",
+    "lesson_hinglish": "Dar ke waqt sharir bhi saath chhod deta hai, mann sambhalna zaroori hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna bhaiya, kal exam hall mein itna ghabra gaya ki pen haath se gir gaya. Seene mein jalan, dimaag ghoom raha tha. Khada bhi nahi reh paya."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Haan, jab mann darr ke maare hil jata hai, toh sharir bhi control mein nahi rehta."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Par yeh sab achanak kyun hota hai? Main toh tayyar tha!"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekho Arjun, jaise kaanpte haath se chai ka pyaala nahi thama, waise hi ghabraaye mann se koi kaam nahi hota. Pehle mann ko thairao, baaki sab apne aap theek ho jayega."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:48:26.513Z"
+  },
+  {
+    "verse_id": "1.31",
+    "chapter_number": 1,
+    "verse_number": 31,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "निमित्तानि च पश्यामि विपरीतानि केशव।\n\nन च श्रेयोऽनुपश्यामि हत्वा स्वजनमाहवे।।1.31।।\n ",
+    "transliteration": "nimittāni cha paśhyāmi viparītāni keśhava\nna cha śhreyo ’nupaśhyāmi hatvā sva-janam āhave\n",
+    "translation_hindi": "।।1.31।। हे केशव! मैं लक्षणों  - (शकुनों) को भी विपरीत देख रहा हूँ और युद्ध में स्वजनोंको मारकर श्रेय (लाभ) भी नहीं देख रहा हूँ।\n ",
+    "translation_english": "I see, Kṛṣṇa, inauspicious omens. I foresee no good in slaying my kinsmen in battle.",
+    "scenario": "College student sees bad omens before exam, fears attempting will hurt family honor if he fails",
+    "lesson_hinglish": "Dar ke shagun mat dekh, kaam kar. Sochne se pehle karna zaroori hai.",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, kal exam hai par sab galat ho raha hai. Subah se kharab shagun dikh rahe hain. Lagta hai fail ho jaunga, ghar ki izzat utar jayegi."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Shagun dekh rahe ho ya bahane dhoondh rahe ho, Arjun?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Nahi Krishna, sach mein! Sab signs bata rahe hain kuch bura hone wala hai. Kaise likhun exam?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Khiladi maidan mein utarne se pehle haar-jeet nahi sochta. Pehle khelega tab pata chalega. Dar ko shagun mat bana, beta."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:48:38.590Z"
+  },
+  {
+    "verse_id": "1.32",
+    "chapter_number": 1,
+    "verse_number": 32,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "न काङ्क्षे विजयं कृष्ण न च राज्यं सुखानि च।\n\nकिं नो राज्येन गोविन्द किं भोगैर्जीवितेन वा।।1.32।।\n ",
+    "transliteration": "na kāṅkṣhe vijayaṁ kṛiṣhṇa na cha rājyaṁ sukhāni cha\nkiṁ no rājyena govinda kiṁ bhogair jīvitena vā\n",
+    "translation_hindi": "।।1.32।। हे कृष्ण! मैं न तो विजय चाहता हूँ, न राज्य चाहता हूँ और न सुखों को ही चाहता हूँ। हे गोविन्द! हमलोगों को राज्य से क्या लाभ? भोगों से क्या लाभ? अथवा जीने से भी क्या लाभ?\n ",
+    "translation_english": "I desire no victory, nor empire, nor pleasures. What have we to do with empire, O Krishna, or enjoyment, or even life?",
+    "scenario": "Arjun feels hopeless after a big fight with his family over career choice and questions the point of continuing",
+    "lesson_hinglish": "Jab dil toota ho, tab sochna mushkil hota hai — ye waqt hai, sach nahin",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, ghar walon se itni buri ladayi hui ki ab kuch achha nahin lag raha. Na padhai, na dost, na kuch. Sab bekaar lagta hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Samajh raha hoon. Dard mein sab kuch bekar dikhta hai."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Toh kya karoon? Sach mein ab kisi cheez ka matlab nahin samajh aa raha."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Jab bukhaar hota hai na, tab meethi chai bhi kadwi lagti hai. Bukhaar ko sach mat samajh lena. Thande dimaag se sochna, dard ke samay nahin."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:48:50.265Z"
+  },
+  {
+    "verse_id": "1.33",
+    "chapter_number": 1,
+    "verse_number": 33,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "येषामर्थे काङ्क्षितं नो राज्यं भोगाः सुखानि च।\n\nत इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च।।1.33।।\n ",
+    "transliteration": "yeṣhām arthe kāṅkṣhitaṁ no rājyaṁ bhogāḥ sukhāni cha\nta ime ’vasthitā yuddhe prāṇāṁs tyaktvā dhanāni cha\n",
+    "translation_hindi": "।।1.33।। जिनके लिये हमारी राज्य, भोग और सुखकी इच्छा है, वे ही ये सब अपने प्राणों की और धन की आशा का त्याग करके युद्ध में खड़े हैं।\n ",
+    "translation_english": "Those for whose sake we desire empire, enjoyment, and pleasures, stand here in war, renouncing life and wealth.",
+    "scenario": "Arjun wants to study abroad to make parents proud, but realizes they'd sacrifice everything for his dream",
+    "lesson_hinglish": "Jiske liye kuch paana chahte ho, wahi sab kuch chhod rahe hain.",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Krishna, Papa apni dukaan bechne jaa rahe hain meri videsh padhai ke liye. Main unke liye hi toh yeh sab chahta tha!"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh jiske liye yeh khushi chahte the, wahi sab kuch khatam kar rahe ho?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Haan... main toh socha tha Papa khush honge. Par ab wahi sabse zyada sacrifice kar rahe hain."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Jaise khet ki suraksha ke liye hi khet jalaana pad jaaye. Jis cheez ke liye ladh rahe ho, wahi saamne khadi hai haarne ke liye."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:49:01.227Z"
+  },
+  {
+    "verse_id": "1.34",
+    "chapter_number": 1,
+    "verse_number": 34,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "आचार्याः पितरः पुत्रास्तथैव च पितामहाः।\n\nमातुलाः श्चशुराः पौत्राः श्यालाः सम्बन्धिनस्तथा।।1.34।।\n ",
+    "transliteration": "āchāryāḥ pitaraḥ putrās tathaiva cha pitāmahāḥ\nmātulāḥ śhvaśhurāḥ pautrāḥ śhyālāḥ sambandhinas tathā\n",
+    "translation_hindi": "।।1.34 -- 1.35।। (टिप्पणी प0 24.1) आचार्य, पिता, पुत्र और उसी प्रकार पितामह, मामा, ससुर, पौत्र, साले तथा अन्य जितने भी सम्बन्धी हैं, मुझ पर प्रहार करने पर भी मैं इनको मारना नहीं चाहता, और हे मधुसूदन! मुझे त्रिलोकी का राज्य मिलता हो, तो भी मैं इनको मारना नहीं चाहता, फिर पृथ्वी के लिये तो (मैं इनको मारूँ ही) क्या?\n ",
+    "translation_english": "all these are to be regarded as one's own self.\n\nTeachers, fathers, sons, grandfathers, uncles, fathers-in-law, grandsons, brothers-in-law, and other kinsmen—all these are to be regarded as one's own self.",
+    "scenario": "Arjun is torn between supporting his friend and his family member in a bitter dispute",
+    "lesson_hinglish": "Rishton ki jung mein jeet bhi haar jaisi lagti hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, mere chacha aur mere sabse achhe dost ka jhagda ho gaya hai business mein. Dono mujhe apne saath chahte hain. Main kaise chunun?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Dono taraf apne log hain. Dil kaanp raha hai na?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Haan! Kissi ka bhi saath dun, doosra toh toot hi jayega. Yeh jung toh jeetni hi nahi chahiye mujhe."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Jab ghar ke do taraf aag lage, toh paani fekne se ek taraf jalti hai, doosri taraf bharosa. Kuch jeet aise hoti hain jo harane se bhi bhaari hain."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:49:12.792Z"
+  },
+  {
+    "verse_id": "1.35",
+    "chapter_number": 1,
+    "verse_number": 35,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "एतान्न हन्तुमिच्छामि घ्नतोऽपि मधुसूदन।\n\nअपि त्रैलोक्यराज्यस्य हेतोः किं नु महीकृते।।1.35।।\n ",
+    "transliteration": "etān na hantum ichchhāmi ghnato ’pi madhusūdana\napi trailokya-rājyasya hetoḥ kiṁ nu mahī-kṛite\n",
+    "translation_hindi": "।।1.34 -- 1.35।। (टिप्पणी प0 24.1) आचार्य, पिता, पुत्र और उसी प्रकार पितामह, मामा, ससुर, पौत्र, साले तथा अन्य जितने भी सम्बन्धी हैं, मुझपर प्रहार करने पर भी मैं इनको मारना नहीं चाहता, और हे मधुसूदन! मुझे त्रिलोकी का राज्य मिलता हो, तो भी मैं इनको मारना नहीं चाहता, फिर पृथ्वीके लिये तो (मैं इनको मारूँ ही) क्या?\n ",
+    "translation_english": "I would not slay them, even if they might slay me, for the sovereignty of the three worlds—how much less for this earth, O Krsna?",
+    "scenario": "Arjun doesn't want to fight his relatives in court over ancestral property despite being cheated",
+    "lesson_hinglish": "Rishton ko bachane ke chakkar mein khud ko mat khona",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, chacha ne zameen pe kabza kar liya. Sab bol rahe hain case karo, lekin woh toh family hai. Main kaise…?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tu chup baitha rahega? Galat ko galat kehne se rishta nahi tootta, Arjun."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Par Krishna, rishte toh rishte hain na? Khoon ka bandhan hai. Nyay se bhi bada?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Rishta woh jo sachhai pe tikha ho. Agar kisi ne zeher milayi chai di, toh 'chacha ne di hai' sochke peeyega kya?"
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:49:24.055Z"
+  },
+  {
+    "verse_id": "1.36",
+    "chapter_number": 1,
+    "verse_number": 36,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "निहत्य धार्तराष्ट्रान्नः का प्रीतिः स्याज्जनार्दन।\n\nपापमेवाश्रयेदस्मान्हत्वैतानाततायिनः।।1.36।।\n ",
+    "transliteration": "nihatya dhārtarāṣhṭrān naḥ kā prītiḥ syāj janārdana\npāpam evāśhrayed asmān hatvaitān ātatāyinaḥ\n",
+    "translation_hindi": "।।1.36।। हे जनार्दन! इन धृतराष्ट्र-सम्बन्धियों को मारकर हमलोगों को क्या प्रसन्नता होगी? इन आततायियों को मारने से तो हमें पाप ही लगेगा।\n ",
+    "translation_english": "If we were to kill the sons of Dhrtarastra, what joy would be ours, O Krsna? Sin alone would accrue to us if we killed these murderous felons.",
+    "scenario": "Arjun wants revenge on a friend who spread rumors about him in college",
+    "lesson_hinglish": "Badla lene se dil halka nahi hota, bojh aur badh jaata hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "angry",
+        "text": "Krishna, wo dost ne mere baare mein jhoothi baatein puri college mein failayi. Ab main bhi uski izzat kharab karunga. Usse sabak sikhaaunga!"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Samajhta hoon Arjun. Dhoka lagta hai, gussa bhi aata hai."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "frustrated",
+        "text": "Toh phir? Main chup baitha rahoon? Usne galat kiya, uski saza milni chahiye na!"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Zeher peeke ye sochna ki doosra marega — ye toh apne pairo pe kulhadi maarna hua. Badla loge toh paap ka bojh tumhare kandhe pe hi rahega."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:49:37.880Z"
+  },
+  {
+    "verse_id": "1.37",
+    "chapter_number": 1,
+    "verse_number": 37,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "तस्मान्नार्हा वयं हन्तुं धार्तराष्ट्रान्स्वबान्धवान्।\n\nस्वजनं हि कथं हत्वा सुखिनः स्याम माधव।।1.37।।\n ",
+    "transliteration": "tasmān nārhā vayaṁ hantuṁ dhārtarāṣhṭrān sa-bāndhavān \nsva-janaṁ hi kathaṁ hatvā sukhinaḥ syāma mādhava\n",
+    "translation_hindi": "।।1.37।। इसलिये अपने बान्धव इन धृतराष्ट्र-सम्बन्धियों को मारने के लिये हम योग्य नहीं हैं; क्योंकि हे माधव! अपने कुटुम्बियों को मारकर हम कैसे सुखी होंगे?\n ",
+    "translation_english": "Therefore, it is not befitting for us to slay our kin, the sons of Dhrtarastra. For if we kill our kinsmen, O Krsna, how can we be happy?",
+    "scenario": "Arjun wants to cut ties with his family after a bitter fight, thinking separation will bring peace",
+    "lesson_hinglish": "Apno ko kho kar jo sukh mile, woh sukh nahi, sehra hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "angry",
+        "text": "Krishna, ab bas. Ghar mein rozz ladai hoti hai. Main soch raha hoon shahar chhod doon, durr chala jaoon. Tab chain milega."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh bhagne se sab theek ho jayega?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "frustrated",
+        "text": "Haan! Inn logo se door rahoon toh sukhi rahoonga na. Koi jhagda nahi, koi taana nahi."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, pyaas lagi ho toh kuaan tod dete ho kya? Apno ko todkar jo sukh milta hai, woh sukh nahi, khaalipan hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:49:48.430Z"
+  },
+  {
+    "verse_id": "1.38",
+    "chapter_number": 1,
+    "verse_number": 38,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "यद्यप्येते न पश्यन्ति लोभोपहतचेतसः।\n\nकुलक्षयकृतं दोषं मित्रद्रोहे च पातकम्।।1.38।।\n ",
+    "transliteration": "yady apy ete na paśhyanti lobhopahata-chetasaḥ\nkula-kṣhaya-kṛitaṁ doṣhaṁ mitra-drohe cha pātakam\n",
+    "translation_hindi": "।।1.38 -- 1.39।। यद्यपि लोभ के कारण जिनका विवेक-विचार लुप्त हो गया है, ऐसे ये (दुर्योधन आदि) कुल का नाश करने से होनेवाले दोष को और मित्रों के साथ द्वेष करने से होनेवाले पाप को नहीं देखते, (तो भी) हे जनार्दन! कुल का नाश करने से होनेवाले दोष को ठीक-ठीक जाननेवाले हमलोग इस पाप से निवृत्त होने का विचार क्यों न करें?\n ",
+    "translation_english": "Though these people, whose minds are overpowered by greed, see no evil in the destruction of a clan and no sin in treachery to friends,",
+    "scenario": "Arjun sees his friends cheating in exam for marks, wonders if he should speak up",
+    "lesson_hinglish": "Galat dekh ke chup rehna bhi galat karna hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Krishna, mere dost exam mein nakal kar rahe hain. Unhe koi paap nahi dikh raha, sirf marks chahiye. Main kya karoon?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Aur tujhe dikh raha hai ki ye galat hai?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Haan dikh raha hai! Par agar main kuch bola toh sab mujhe hi bura kahenge. Chup rehna theek hai na?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Beta, agar ghar mein aag lagi ho aur tu dekh ke chup rahe, toh baki sab ke saath tera ghar bhi jalega. Sahi galat dikhta hai toh awaz zaroori hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:49:58.774Z"
+  },
+  {
+    "verse_id": "1.39",
+    "chapter_number": 1,
+    "verse_number": 39,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "कथं न ज्ञेयमस्माभिः पापादस्मान्निवर्तितुम्।\n\nकुलक्षयकृतं दोषं प्रपश्यद्भिर्जनार्दन।।1.39।।\n ",
+    "transliteration": "kathaṁ na jñeyam asmābhiḥ pāpād asmān nivartitum\nkula-kṣhaya-kṛitaṁ doṣhaṁ prapaśhyadbhir janārdana\n",
+    "translation_hindi": "।।1.38 -- 1.39।। यद्यपि लोभ के कारण जिनका विवेक-विचार लुप्त हो गया है, ऐसे ये (दुर्योधन आदि) कुल का नाश करने से होनेवाले दोष को और मित्रों के साथ द्वेष करने से होनेवाले पाप को नहीं देखते, (तो भी) हे जनार्दन! कुल का नाश करने से होनेवाले दोष को ठीक-ठीक जाननेवाले हमलोग इस पाप से निवृत्त होनेका विचार क्यों न करें?\n ",
+    "translation_english": "Why should we not learn to shun this crime—we who see the evil of ruining a clan, O Krishna?",
+    "scenario": "Arjun knows his college friends are planning to cheat in exams but feels pressured to join them",
+    "lesson_hinglish": "Dusre galat kar rahe hain, toh hum bhi karein — yeh buddhi nahi hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Krishna, mere saare dost exam mein nakal karenge. Main akela sahi raasta choose karun toh pagal nahi lagunga kya?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tum soch rahe ho ki sab galat kar rahe hain toh tum bhi kar lo?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Haan par sabko pata hai yeh galat hai, phir bhi kar rahe hain. Main hi kyun peeche rahun?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, agar dus log galatfehmi mein kuaan mein kood rahe hain, toh gyaani woh jo kinare pe rukta hai. Bheed mein jaana aasaan hai, sahi pe khada rehna himmat hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:50:10.242Z"
+  },
+  {
+    "verse_id": "1.40",
+    "chapter_number": 1,
+    "verse_number": 40,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "कुलक्षये प्रणश्यन्ति कुलधर्माः सनातनाः।\n\nधर्मे नष्टे कुलं कृत्स्नमधर्मोऽभिभवत्युत।।1.40।।\n ",
+    "transliteration": "kula-kṣhaye praṇaśhyanti kula-dharmāḥ sanātanāḥ\ndharme naṣhṭe kulaṁ kṛitsnam adharmo ’bhibhavaty uta\n",
+    "translation_hindi": "।।1.40।। कुल का क्षय होने पर सदा से चलते आये कुलधर्म नष्ट हो जाते हैं और धर्म का नाश होनेपर (बचे हुए) सम्पूर्ण कुल को अधर्म दबा लेता है।\n ",
+    "translation_english": "\n\nWith the ruin of a clan, its ancient traditions perish, and when traditions perish, lawlessness overtakes the whole clan.",
+    "scenario": "Arjun worried about changing family values and losing traditional respect in modern times",
+    "lesson_hinglish": "Parampara khaali rasm nahi, rishton ki buniyaad hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, ghar mein ab koi samay par baithke khana nahi khata, koi kisi se theek se baat nahi karta. Sab badal gaya hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tujhe lagta hai parampara toot rahi hai?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Haan, aur jab yeh choti choti cheezein khatam hoti hain, toh phir kya bacha rehta hai?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekh Arjun, ghar ki neev pe jo pathar rakhe hain, woh hil jaayein toh deewar tedhi ho jaati hai. Parampara sirf rasm nahi, rishton ki buniyaad hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:50:21.405Z"
+  },
+  {
+    "verse_id": "1.41",
+    "chapter_number": 1,
+    "verse_number": 41,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "अधर्माभिभवात्कृष्ण प्रदुष्यन्ति कुलस्त्रियः।\n\nस्त्रीषु दुष्टासु वार्ष्णेय जायते वर्णसङ्करः।।1.41।।\n ",
+    "transliteration": "adharmābhibhavāt kṛiṣhṇa praduṣhyanti kula-striyaḥ\nstrīṣhu duṣhṭāsu vārṣhṇeya jāyate varṇa-saṅkaraḥ\n",
+    "translation_hindi": "।।1.41।। हे कृष्ण! अधर्म के अधिक बढ़ जाने से कुल की स्त्रियाँ दूषित हो जाती हैं; (और) हे वार्ष्णेय! स्त्रियों के दूषित होने पर वर्णसंकर पैदा हो जाते हैं।\n ",
+    "translation_english": "When lawlessness prevails, O Krsna, the women of the clan become corrupted; when women become corrupted, there arises an intermixing of classes.",
+    "scenario": "Arjun worried about society's increasing corruption and lack of values affecting everyone",
+    "lesson_hinglish": "Jab ghar mein niyam tootte hain, sab gadbad ho jaata hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, aajkal dekho kitna badal gaya hai sab. Ghar mein bhi, bahar bhi — koi kisi ki izzat nahi karta. Sab ulta-pulta ho raha hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Haan Arjun, jab dharma kamzor padta hai, toh sabse pehle ghar ki neev hilti hai."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Matlab? Ghar ki neev kaise hilti hai?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekho beta, jaise khet mein pani ka niyam bigde, toh fasal kharab hoti hai — waise hi ghar mein maryada toote, toh poori family pe asar padta hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:50:31.447Z"
+  },
+  {
+    "verse_id": "1.42",
+    "chapter_number": 1,
+    "verse_number": 42,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "सङ्करो नरकायैव कुलघ्नानां कुलस्य च।\n\nपतन्ति पितरो ह्येषां लुप्तपिण्डोदकक्रियाः।।1.42।।\n ",
+    "transliteration": "saṅkaro narakāyaiva kula-ghnānāṁ kulasya cha\npatanti pitaro hy eṣhāṁ lupta-piṇḍodaka-kriyāḥ\n",
+    "translation_hindi": "।।1.42।। वर्णसंकर कुलघातियों को और कुल को नरक में ले जानेवाला ही होता है। श्राद्ध और तर्पण न मिलने से इन- (कुलघातियों-) के पितर भी अपने स्थान से गिर जाते हैं।\n ",
+    "translation_english": "This mixing of classes leads to hell for the clan itself and its destroyers; for the spirits of their ancestors fall degraded, deprived of the ritual offerings of food and water.",
+    "scenario": "Arjun worries his modern choices will dishonor his conservative family and ancestors",
+    "lesson_hinglish": "Purane riwaaz ko samajh ke badlo, todne se sab bikhar jaata hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, main engineering chhod ke music seekhna chahta hoon. Par papa kehte hain khandaan ki izzat kharab ho jayegi, purkhe bhi sharminda honge."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tum soch rahe ho agar purani parampara nahi maani, toh sab barbaad ho jayega?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Haan Krishna. Kya sach mein apne faislon se poore khandaan ka bhala-bura depend karta hai?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, puraneped ko samajh ke naye patton ki zaroorat hoti hai. Agar jad se hi ukhaad doge, toh pet todne aur naya lagane mein farak hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:50:43.627Z"
+  },
+  {
+    "verse_id": "1.43",
+    "chapter_number": 1,
+    "verse_number": 43,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "दोषैरेतैः कुलघ्नानां वर्णसङ्करकारकैः।\n\nउत्साद्यन्ते जातिधर्माः कुलधर्माश्च शाश्वताः।।1.43।।\n ",
+    "transliteration": "doṣhair etaiḥ kula-ghnānāṁ varṇa-saṅkara-kārakaiḥ\nutsādyante jāti-dharmāḥ kula-dharmāśh cha śhāśhvatāḥ\n",
+    "translation_hindi": "।।1.43।। इन वर्णसंकर पैदा करनेवाले दोषोंसे कुलघातियों के सदा से चलते आये कुलधर्म और जातिधर्म नष्ट हो जाते हैं।\n ",
+    "translation_english": "By the sins of the clan-destroyers who bring about intermixing of classes, the ancient traditions of the clans and classes are destroyed.",
+    "scenario": "Arjun is worried about his sister's inter-caste marriage destroying family traditions and izzat",
+    "lesson_hinglish": "Parampara ka matlab rishton ki suraksha hai, bhed-bhaav nahi",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, behen ne dusre jaati mein shaadi kar li. Papa keh rahe hain khandaan ki parampara toot gayi, sab kharab ho jayega."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Aur tujhe kya lagta hai? Sach mein parampara toot gayi?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Pata nahi... lekin log kya kahenge? Samaj mein izzat ka sawaal hai na?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Parampara ek khet ki tarah hai. Asli suraksha usme pyar aur sanskaar ugane se hoti hai, chaardiwari se nahi. Bhed-bhaav se izzat nahi, prem se milti hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:50:54.166Z"
+  },
+  {
+    "verse_id": "1.44",
+    "chapter_number": 1,
+    "verse_number": 44,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "उत्सन्नकुलधर्माणां मनुष्याणां जनार्दन।\n\nनरकेऽनियतं वासो भवतीत्यनुशुश्रुम।।1.44।।\n ",
+    "transliteration": "utsanna-kula-dharmāṇāṁ manuṣhyāṇāṁ janārdana\nnarake ‘niyataṁ vāso bhavatītyanuśhuśhruma\n",
+    "translation_hindi": "।।1.44।। हे जनार्दन! जिनके कुलधर्म नष्ट हो जाते हैं, उन मनुष्यों का बहुत काल तक नरकों में वापस होता है, ऐसा हम सुनते आये हैं।\n ",
+    "translation_english": "For those whose clan laws are destroyed, dwelling in hell is ordained, O Krishna; thus, we have heard.",
+    "scenario": "Arjun worries that breaking family tradition will bring disaster and shame to everyone",
+    "lesson_hinglish": "Purane darr se mat jeeo, sachai se jiyo",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, maine suna hai jo apne khandaan ki parampara todta hai, uska toh bura haal hota hai. Sab barbaad ho jaata hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Hmm. Yeh baat tumne suni hai, ya tumne dekhi hai?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Matlab? Suni hai... buzurgon ne kaha hai. Galat thodi hoga?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, darr sunne se nahi, samajhne se jaata hai. Jo baat dil mein sach lage, wahi karo. Kisi ke kahne se narak nahi ban jaata."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:51:04.399Z"
+  },
+  {
+    "verse_id": "1.45",
+    "chapter_number": 1,
+    "verse_number": 45,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "अहो बत महत्पापं कर्तुं व्यवसिता वयम्।\n\nयद्राज्यसुखलोभेन हन्तुं स्वजनमुद्यताः।।1.45।।\n ",
+    "transliteration": "aho bata mahat pāpaṁ kartuṁ vyavasitā vayam\nyad rājya-sukha-lobhena hantuṁ sva-janam udyatāḥ\n",
+    "translation_hindi": "।।1.45।। यह बड़े आश्चर्य और खेद की बात है कि हमलोग बड़ा भारी पाप करने का निश्चय कर बैठे हैं, जो कि राज्य और सुख के लोभ से अपने स्वजनों को मारने के लिये तैयार हो गये हैं!\n ",
+    "translation_english": "Alas! We have resolved to commit a great sin, for we are ready to slay our kin out of desire for sovereignty and enjoyment.",
+    "scenario": "Arjun feels guilty about accepting a promotion that his friend also wanted",
+    "lesson_hinglish": "Apni bhalai ke liye galat kaam justify mat kar",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, office mein promotion mila par mera dost bhi wahi chahta tha. Ab soch raha hoon, maine jo kaand kiya meeting mein usse giraane ke liye..."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Aur ab dil mein kya chal raha hai?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Yahi ki... yaar promotion zaroori thi na? Ghar pe paise ki zaroorat hai. Toh kya galat kiya maine?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, bhookh lagi ho toh bhi padosi ki roti churana sahi nahi hota. Zaroorat galat kaam ko sahi nahi bana deti."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:51:15.117Z"
+  },
+  {
+    "verse_id": "1.46",
+    "chapter_number": 1,
+    "verse_number": 46,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "यदि मामप्रतीकारमशस्त्रं शस्त्रपाणयः।\n\nधार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत्।।1.46।।\n ",
+    "transliteration": "yadi mām apratīkāram aśhastraṁ śhastra-pāṇayaḥ\ndhārtarāṣhṭrā raṇe hanyus tan me kṣhemataraṁ bhavet\n",
+    "translation_hindi": "।।1.46।। अगर ये हाथों में शस्त्र-अस्त्र लिये हुए धृतराष्ट्र के पक्षपाती लोग युद्धभूमि में सामना न करनेवाले तथा शस्त्ररहित मुझ को मार भी दें, तो वह मेरे लिये बड़ा ही हितकारक होगा।\n ",
+    "translation_english": "If the well-armed sons of Dhrtarastra should slay me in battle, unresisting and unarmed, that would be better for me.",
+    "scenario": "Arjun feels it's easier to give up on a tough situation than face it with full effort",
+    "lesson_hinglish": "Haar ke bahaane dhundna, ladne se zyada aasaan lagta hai par galat hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, mujhse ye CA ka exam nahi hoga. Main soch raha hoon bina tayaari kiye exam de doon, fail ho jaoon, phir sab samajh jaayenge ye mera nahi hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tu khud ko harane ka raasta dhundh raha hai?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Nahi nahi, main toh bas soch raha hoon bina koshish kiye haar jaana kam dukh dega. Logon ko bhi pata chalega ki maine try hi nahi kiya."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Cricket match mein bina bat uthaye out hona, khelke out hone se behtar nahi hota. Haar ke liye bahaane banana, ladne se zyada aasaan zaroor hai, par galat bhi hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:51:27.293Z"
+  },
+  {
+    "verse_id": "1.47",
+    "chapter_number": 1,
+    "verse_number": 47,
+    "chapter_name": "Arjuna Visada Yoga",
+    "sanskrit": "सञ्जय उवाच\n\nएवमुक्त्वाऽर्जुनः संख्ये रथोपस्थ उपाविशत्।\n\nविसृज्य सशरं चापं शोकसंविग्नमानसः।।1.47।।\n ",
+    "transliteration": "sañjaya uvācha\nevam uktvārjunaḥ saṅkhye rathopastha upāviśhat\nvisṛijya sa-śharaṁ chāpaṁ śhoka-saṁvigna-mānasaḥ\n",
+    "translation_hindi": "।।1.47।। संजय बोले - ऐसा कहकर शोकाकुल मनवाले अर्जुन बाणसहित धनुष का त्याग करके युद्धभूमि में रथके मध्यभाग में बैठ गये।\n ",
+    "translation_english": "Sanjaya said: Having spoken thus on the battlefield, Arjuna threw aside his bow and arrows and sat down on the chariot seat, his heart overwhelmed with grief.",
+    "scenario": "College student overwhelmed by exam pressure gives up studying mid-preparation",
+    "lesson_hinglish": "Ruk jaana solution nahi hai, saamna karna padta hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, kal exam hai par main padh hi nahi pa raha. Sab kuch itna mushkil lag raha hai ki maine kitaab band kar di."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh kitaab chodke baith gaye, jaise Arjun ne dhanush phenk diya tha?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Haan... par agar mushkil zyada ho toh kya karein? Darr lag raha hai."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekho beta, barish mein chhaata phenkne se bheegna kam nahi hota. Mushkil se bhaagna nahi, usse samajhna padta hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:51:36.977Z"
+  },
+  {
+    "verse_id": "2.1",
+    "chapter_number": 2,
+    "verse_number": 1,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "सञ्जय उवाच\n\nतं तथा कृपयाऽविष्टमश्रुपूर्णाकुलेक्षणम्।\n\nविषीदन्तमिदं वाक्यमुवाच मधुसूदनः।।2.1।।\n ",
+    "transliteration": "sañjaya uvācha\ntaṁ tathā kṛipayāviṣhṭamaśhru pūrṇākulekṣhaṇam\nviṣhīdantamidaṁ vākyam uvācha madhusūdanaḥ\n",
+    "translation_hindi": "।।2.1।। संजय बोले - वैसी कायरता से आविष्ट उन अर्जुन के प्रति, जो कि विषाद कर रहे हैं और आँसुओं के कारण जिनके नेत्रों की देखने की शक्ति अवरुद्ध हो रही है, भगवान् मधुसूदन ये (आगे कहे जानेवाले) वचन बोले।\n ",
+    "translation_english": "Sanjaya said: To him, who was overcome with pity, whose eyes were wet with tears, who was sorrow-stricken and bore a bewildered look, Sri Krishna spoke as follows:",
+    "scenario": "Arjun overwhelmed with emotion before a difficult situation, tears in eyes, unable to see clearly",
+    "lesson_hinglish": "Jab dil aansuon se bhara ho, tab bhi koi tumhare saath hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, main rok nahi paa raha... aankhon mein aansu aa gaye hain. Kuch samajh nahi aa raha kya sahi hai, kya galat."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "observing",
+        "text": "Dekh raha hoon Arjun. Teri aankhen bhar aayi hain, chehra utra hua hai."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Toh ab kya karoon? Aise halat mein toh kuch dikhta bhi nahi theek se..."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "warm_smile",
+        "text": "Jab barish mein raasta nahi dikhta, tab koi saath chalta hai na? Main hoon yahan. Baat karte hain."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:51:47.794Z"
+  },
+  {
+    "verse_id": "2.2",
+    "chapter_number": 2,
+    "verse_number": 2,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "श्री भगवानुवाच\n\nकुतस्त्वा कश्मलमिदं विषमे समुपस्थितम्।\n\nअनार्यजुष्टमस्वर्ग्यमकीर्तिकरमर्जुन।।2.2।।\n ",
+    "transliteration": "śhrī bhagavān uvācha\nkutastvā kaśhmalamidaṁ viṣhame samupasthitam\nanārya-juṣhṭamaswargyam akīrti-karam arjuna\n",
+    "translation_hindi": "।।2.2।। श्रीभगवान् बोले (टिप्पणी प0 38.1) - हे अर्जुन! इस विषम अवसरपर तुम्हें यह कायरता कहाँसे प्राप्त हुई, जिसका कि श्रेष्ठ पुरुष सेवन नहीं करते, जो स्वर्गको देनेवाली नहीं है और कीर्ति करनेवाली भी नहीं है।\n ",
+    "translation_english": "The Lord said, \"Whence comes this despondency upon you, O Arjuna, in this crisis? It is unfitting for a noble person; it is disgraceful and it obstructs one's attainment of heaven.\"",
+    "scenario": "Arjun backs out from a crucial college presentation at the last moment due to fear",
+    "lesson_hinglish": "Mushkil waqt mein haar maan lena na shareshth hai, na samajhdaari",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, kal meri presentation thi college mein. Sab tayyaari ki thi par stage pe jaake... main bhaag gaya. Himmat nahi hui."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Achha? Sab kuch ready tha, phir achanak yeh dar kahan se aa gaya?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Pata nahi. Soch liya ki chhor deta hoon. Kya farak padta hai?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, cricket mein jab catch aaye toh seedhe khade rehna kaayarta hai. Zaroori waqt pe peeche hatna na izzat deta hai, na aage badhne ka raasta."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:51:59.198Z"
+  },
+  {
+    "verse_id": "2.3",
+    "chapter_number": 2,
+    "verse_number": 3,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते।\n\nक्षुद्रं हृदयदौर्बल्यं त्यक्त्वोत्तिष्ठ परन्तप।।2.3।।\n ",
+    "transliteration": "klaibyaṁ mā sma gamaḥ pārtha naitat tvayyupapadyate\nkṣhudraṁ hṛidaya-daurbalyaṁ tyaktvottiṣhṭha parantapa\n",
+    "translation_hindi": "।।2.3।। हे पृथानन्दन अर्जुन ! इस नपुंसकताको मत प्राप्त हो; क्योंकि तुम्हारेमें यह उचित नहीं है। हे परंतप ! हृदयकी इस तुच्छ दुर्बलताका त्याग करके युद्धके लिये खड़े हो जाओ।\n ",
+    "translation_english": "Do not yield to unmanliness, O Arjuna, it does not befit you. Shake off this base faint-heartedness and arise, O conqueror of foes!",
+    "scenario": "Arjun is avoiding a difficult conversation with his papa about choosing arts over engineering",
+    "lesson_hinglish": "Dil ki kamzori chhod, apne liye khada ho ja",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, papa se baat karni chahiye apne sapne ke baare mein, par himmat nahi ho rahi. Darr lag raha hai unhe hurt na kar doon."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tu apni sachi baat dabaaye baitha rahega?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Lekin agar maine baat ki aur sab bigad gaya? Shayad chup rehna hi theek hai."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, crichet mein gend se darr ke maidan chhod diya toh khiladi kaise kahlaayega? Dil ki kamzori hatao aur apni baat rakho."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:52:09.335Z"
+  },
+  {
+    "verse_id": "2.4",
+    "chapter_number": 2,
+    "verse_number": 4,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "अर्जुन उवाच\n\nकथं भीष्ममहं संख्ये द्रोणं च मधुसूदन।\n\nइषुभिः प्रतियोत्स्यामि पूजार्हावरिसूदन।।2.4।।\n ",
+    "transliteration": "arjuna uvācha\nkathaṁ bhīṣhmam ahaṁ sankhye droṇaṁ cha madhusūdana\niṣhubhiḥ pratiyotsyāmi pūjārhāvari-sūdana\n",
+    "translation_hindi": "।।2.4।। अर्जुन बोले - हे मधुसूदन! मैं रणभूमिमें भीष्म और द्रोणके साथ बाणोंसे युद्ध कैसे करूँ? क्योंकि हे अरिसूदन! ये दोनों ही पूजाके योग्य हैं।\n ",
+    "translation_english": "Arjuna said, \"O slayer of foes, how can I aim arrows in battle against Bhisma and Drona, who are worthy of reverence?\"",
+    "scenario": "Arjun must stand up to his respected teacher who is supporting unfair rules, torn between izzat and what's right",
+    "lesson_hinglish": "Samman karo, par galat ko galat kehna bhi zaruri hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, hamare principal sir college mein ladkiyon ke liye galat rule bana rahe hain. Main kaise unka virodh karun? Wo mere sabse pujniye teacher hain!"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Samjha. Izzat dene wale ke saamne khade hona mushkil lagta hai."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Toh main chup rahu? Lekin andar se lagta hai ye theek nahi hai."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, jis tarah pita ko bhi samman dete hue galat raaste se rok sakte ho, waise hi teacher ko. Samman vyakti ko, par sach dharm ko dena hota hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:52:20.906Z"
+  },
+  {
+    "verse_id": "2.5",
+    "chapter_number": 2,
+    "verse_number": 5,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "गुरूनहत्वा हि महानुभावान्\n\nश्रेयो भोक्तुं भैक्ष्यमपीह लोके।\n\nहत्वार्थकामांस्तु गुरूनिहैव\n\nभुञ्जीय भोगान् रुधिरप्रदिग्धान्।।2.5।।\n ",
+    "transliteration": "gurūnahatvā hi mahānubhāvān\nśhreyo bhoktuṁ bhaikṣhyamapīha loke\nhatvārtha-kāmāṁstu gurūnihaiva\nbhuñjīya bhogān rudhira-pradigdhān\n",
+    "translation_hindi": "।।2.5।। महानुभाव गुरुजनोंको न मारकर इस लोकमें मैं भिक्षाका अन्न खाना भी श्रेष्ठ समझता हूँ।  क्योंकि गुरुजनोंको मारकर यहाँ रक्तसे सने हुए तथा धनकी कामनाकी मुख्यतावाले भोगोंको ही तो भोगूँगा! \n ",
+    "translation_english": "It is better even to live on a beggar's fare in this world than to slay these most venerable teachers. If I were to slay my teachers, though they may be degraded by desire for wealth, I would only be enjoying blood-stained pleasures here.",
+    "scenario": "Arjun is pressured to expose his corrupt teacher to get ahead in college, but feels guilty about betraying his guru",
+    "lesson_hinglish": "Galat tarike se jeeta hua khel bhi haar jaisa lagta hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Krishna, mere college mein principal sir ko complaint karoon toh mujhe aage badhne ka mauka milega. Par sir ne mujhe bahut padhaya hai... yeh sahi hai kya?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh dil mein kya keh raha hai?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Confusion hai. Sab kehte hain opportunity hai, maar le shot. Par mujhe lagta hai khoon laga hai iss safalta mein."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekh Arjun, galat raste se jeeti hui race mein bhi mukut pehenoge toh woh kante jaisa chubhega. Bhookhe sona better hai, khoon lagaa laddu khaane se."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:52:35.858Z"
+  },
+  {
+    "verse_id": "2.6",
+    "chapter_number": 2,
+    "verse_number": 6,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "न चैतद्विद्मः कतरन्नो गरीयो\n\nयद्वा जयेम यदि वा नो जयेयुः।\n\nयानेव हत्वा न जिजीविषाम\n\nस्तेऽवस्थिताः प्रमुखे धार्तराष्ट्राः।।2.6।।\n ",
+    "transliteration": "na chaitadvidmaḥ kataranno garīyo\nyadvā jayema yadi vā no jayeyuḥ\nyāneva hatvā na jijīviṣhāmas\nte ’vasthitāḥ pramukhe dhārtarāṣhṭrāḥ\n",
+    "translation_hindi": "।।2.6।। हम यह भी नहीं जानते कि हमलोगोंके लिये युद्ध करना और न करना - इन दोनोंमेंसे कौन-सा अत्यन्त श्रेष्ठ है; और हमें इसका भी पता नहीं है कि हम उन्हें जीतेंगे अथवा वे हमें जीतेंगे। जिनको मारकर हम जीना भी नहीं चाहते, वे ही धृतराष्ट्रके सम्बन्धी हमारे सामने खड़े हैं।\n ",
+    "translation_english": "We do not know which of the two is better for us: whether our vanquishing them or their vanquishing us. The very sons of Dhrtarastra, whom, if we were to slay, we would not wish to live, even they are standing in array against us.",
+    "scenario": "Arjun is confused about choosing between two college streams — both have pros and cons, can't decide which is right",
+    "lesson_hinglish": "Sochte rehne se raasta nahi banta, chalna padta hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Krishna, mujhe samajh nahi aa raha science loon ya commerce. Dono mein kuch achha hai, kuch bura. Kaunsa sahi hai?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Aur agar galat chunav ho gaya toh?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Yehi toh dar hai! Isliye sochu ya na sochu, kuch samajh nahi aa raha. Kaash pehle se pata hota ki kya hoga!"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, do raaste dekhte huye baithoge toh kahin nahi pahunchoge. Khet mein hal chalaana zaroori hai, baarish ki guarantee nahi."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:52:46.814Z"
+  },
+  {
+    "verse_id": "2.7",
+    "chapter_number": 2,
+    "verse_number": 7,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "कार्पण्यदोषोपहतस्वभावः\n\nपृच्छामि त्वां धर्मसंमूढचेताः।\n\nयच्छ्रेयः स्यान्निश्िचतं ब्रूहि तन्मे\n\nशिष्यस्तेऽहं शाधि मां त्वां प्रपन्नम्।।2.7।।\n ",
+    "transliteration": "kārpaṇya-doṣhopahata-svabhāvaḥ\npṛichchhāmi tvāṁ dharma-sammūḍha-chetāḥ\nyach-chhreyaḥ syānniśhchitaṁ brūhi tanme\nśhiṣhyaste ’haṁ śhādhi māṁ tvāṁ prapannam\n",
+    "translation_hindi": "।।2.7।। कायरतारूप दोषसे तिरस्कृत स्वभाववाला और धर्मके विषयमें मोहित अन्तःकरणवाला मैं आपसे पूछता हूँ कि जो निश्चित कल्याण करनेवाली हो, वह मेरे लिये कहिये। मैं आपका शिष्य हूँ। आपके शरण हुए मुझे शिक्षा दीजिये।",
+    "translation_english": "With my heart stricken by the fault of weak compassion, my mind perplexed about my duty, I implore you to tell me for certain what is good for me. I am your disciple; teach me, who have taken refuge in you.",
+    "scenario": "Arjun is confused whether to pursue engineering like papa wants or music like he loves, feels stuck and weak for not deciding",
+    "lesson_hinglish": "Confusion mein atakna nahi, sahi raasta poochh lena hi samajhdaari hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Krishna, main bahut uljha hua hoon. Engineering ya music, kya sahi hai samajh nahi aa raha. Khud ko kamzor lagta hoon ki faisla nahi le pa raha."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Uljhan mein hona galat nahi hai Arjun. Sabke saath hota hai."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Par main khud decide nahi kar pa raha... yeh toh kamzori hai na?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Raaste pe bhatak ke ghumna kamzori hai. Par kisi jaankar se raasta pooch lena? Woh toh samajhdaari hai, Arjun."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:53:00.289Z"
+  },
+  {
+    "verse_id": "2.8",
+    "chapter_number": 2,
+    "verse_number": 8,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "न हि प्रपश्यामि ममापनुद्या\n\nद्यच्छोकमुच्छोषणमिन्द्रियाणाम्।\n\nअवाप्य भूमावसपत्नमृद्धम्\n\nराज्यं सुराणामपि चाधिपत्यम्।।2.8।।\n ",
+    "transliteration": "na hi prapaśhyāmi mamāpanudyād\nyach-chhokam uchchhoṣhaṇam-indriyāṇām\navāpya bhūmāv-asapatnamṛiddhaṁ\nrājyaṁ surāṇāmapi chādhipatyam\n",
+    "translation_hindi": "।।2.8।। पृथ्वीपर धन-धान्य-समृद्ध और शत्रुरहित राज्य तथा स्वर्गमें देवताओंका आधिपत्य मिल जाय तो भी इन्द्रियोंको सुखानेवाला मेरा जो शोक है, वह दूर हो जाय - ऐसा मैं नहीं देखता हूँ।",
+    "translation_english": "Even if I were to win unchallenged sovereignty of a prosperous earth or even lordship over the Devas, I do not feel that it would dispel the grief that withers up my senses.",
+    "scenario": "Arjun feels empty despite achieving good marks, college admission, and family pride",
+    "lesson_hinglish": "Bahar ki safalta andar ka dukh nahi mita sakti",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, achhe marks aaye, accha college mila, ghar mein sab khush hain... phir bhi andar se khaali-khaali mehsoos hota hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh safalta mil gayi, par shanti nahi mili?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Haan! Sab kuch hai, phir bhi dil bhara nahi. Yeh kaisa dukh hai jo jaata hi nahi?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Pyaasi zameen par kitna bhi paani daal do, agar beej galat ho toh kuch ugta nahi. Andar ka sukoon bahar ki cheezon se nahi aata beta."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:53:11.205Z"
+  },
+  {
+    "verse_id": "2.9",
+    "chapter_number": 2,
+    "verse_number": 9,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "सञ्जय उवाच\n\nएवमुक्त्वा हृषीकेशं गुडाकेशः परन्तप।\n\nन योत्स्य इति गोविन्दमुक्त्वा तूष्णीं बभूव ह।।2.9।।\n ",
+    "transliteration": "sañjaya uvācha\nevam-uktvā hṛiṣhīkeśhaṁ guḍākeśhaḥ parantapa\nna yotsya iti govindam uktvā tūṣhṇīṁ babhūva ha\n",
+    "translation_hindi": "।।2.9।। संजय बोले - हे शत्रुतापन धृतराष्ट्र! ऐसा कहकर निद्राको जीतनेवाले अर्जुन अन्तर्यामी भगवान् गोविन्दसे 'मैं युद्ध नहीं करूँगा' ऐसा साफ-साफ कहकर चुप हो गये।\n ",
+    "translation_english": "Sanjaya said, Having thus spoken to Sri Krsna, Arjuna, the conqueror of sleep and the scorcher of foes, said, \"I will not fight,\" and became silent.",
+    "scenario": "Arjun decides to quit pursuing CA after multiple failures, declares he's done and goes silent",
+    "lesson_hinglish": "Haar maan ke chup baith jaana, samasyaa ka hal nahi hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, CA ke teen baar attempt kiye, teen baar fail. Ab bas, main kuch nahi karunga. Meri sunno mat."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Haan Arjun, teri takleef samajhta hoon. Par ye chup baith jaana kya sahi hai?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "frustrated",
+        "text": "Sahi galat kya farak padta hai? Maine apna faisla le liya. Chup hoon ab."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekh, khet mein hal chalaana band kar diya toh fasal nahi ugegi. Chup baith ke koi raasta nahi milta, baat karni padti hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:53:22.302Z"
+  },
+  {
+    "verse_id": "2.10",
+    "chapter_number": 2,
+    "verse_number": 10,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "तमुवाच हृषीकेशः प्रहसन्निव भारत।\n\nसेनयोरुभयोर्मध्ये विषीदन्तमिदं वचः।।2.10।।\n ",
+    "transliteration": "tam-uvācha hṛiṣhīkeśhaḥ prahasanniva bhārata\nsenayorubhayor-madhye viṣhīdantam-idaṁ vachaḥ\n",
+    "translation_hindi": "।।2.10।। हे भरतवंशोद्भव धृतराष्ट्र! दोनों सेनाओंके मध्यभागमें विषाद करते हुए उस अर्जुनके प्रति हँसते हुए-से भगवान् हृषीकेश यह (आगे कहे जानेवाले) वचन बोले।\n ",
+    "translation_english": "O King, to him who was thus sorrowing between the two armies, Sri Krishna spoke the following words, as if smiling (by way of ridicule).",
+    "scenario": "Arjun is overthinking a small mistake he made in college presentation, feeling embarrassed",
+    "lesson_hinglish": "Jab ghabrao, tab Krishna muskuraate hain — tension lene ki nahi, samajhne ki baat hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, kal presentation mein ek line bhool gaya. Sab has rahe the. Ab kaise muh dikhaun college mein?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "gentle_smile",
+        "text": "Aur tu yahan baith ke soch raha hai ki duniya khatam ho gayi?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Tum has rahe ho? Main yahan pareshan hoon aur tum mazaak bana rahe ho!"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, jab bachcha girta hai seekhte waqt, maa daantti nahi, muskurati hai. Kyunki wo jaanti hai — yeh gir jaana nahi, uth jaana hai. Main bhi wohi dekh raha hoon."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:53:33.816Z"
+  },
+  {
+    "verse_id": "2.11",
+    "chapter_number": 2,
+    "verse_number": 11,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "श्री भगवानुवाच\n\nअशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे।\n\nगतासूनगतासूंश्च नानुशोचन्ति पण्डिताः।।2.11।।\n ",
+    "transliteration": "śhrī bhagavān uvācha\naśhochyān-anvaśhochas-tvaṁ prajñā-vādānśh cha bhāṣhase\ngatāsūn-agatāsūnśh-cha nānuśhochanti paṇḍitāḥ\n",
+    "translation_hindi": "।।2.11।। श्रीभगवान् बोले - तुमने शोक न करनेयोग्यका शोक किया है और  पण्डिताईकी बातें कह रहे हो; परन्तु जिनके प्राण चले गये हैं, उनके लिये और जिनके प्राण नहीं गये हैं, उनके लिये पण्डितलोग शोक नहीं करते।\n ",
+    "translation_english": "The Lord said, \"You grieve for those who should not be grieved for; yet you speak words of wisdom. The wise grieve neither for the dead nor for the living.\"",
+    "scenario": "Arjun is crying over his grandmother's death while neglecting his own present responsibilities",
+    "lesson_hinglish": "Jo ho gaya uska rona aur jo hai uski fikr — dono hi samajhdaari nahi",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, dadi ko gaye teen mahine ho gaye...par main abhi bhi kuch kar nahi paa raha. Padhai bhi choot gayi, ghar pe sab pareshan hain."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Tumhe dadi se bahut pyaar tha, yeh main jaanta hoon. Par baat sirf dadi ki hai kya?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Matlab? Main toh bas sochta hoon ki kaash main aur waqt de pata unhe... ab kuch bacha hi nahi."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, jo train chali gayi uske peeche bhaagna aur jo platform pe khadi hai usse chookna — dono hi nasamajhi hai. Samajhdaar apna safar jaari rakhta hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:53:46.517Z"
+  },
+  {
+    "verse_id": "2.12",
+    "chapter_number": 2,
+    "verse_number": 12,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "न त्वेवाहं जातु नासं न त्वं नेमे जनाधिपाः।\n\nन चैव न भविष्यामः सर्वे वयमतः परम्।।2.12।।\n ",
+    "transliteration": "na tvevāhaṁ jātu nāsaṁ na tvaṁ neme janādhipāḥ\nna chaiva na bhaviṣhyāmaḥ sarve vayamataḥ param\n",
+    "translation_hindi": "।।2.12।। किसी कालमें मैं नहीं था और तू नहीं था तथा ये राजालोग नहीं थे, यह बात भी नहीं है; और इसके बाद (भविष्य में) मैं, तू और राजलोग - हम सभी नहीं रहेंगे, यह बात भी नहीं है।\n ",
+    "translation_english": "There never was a time when I did not exist, nor you, nor any of these kings. Nor will there be any time in the future when all of us shall cease to exist.",
+    "scenario": "Arjun is anxious about losing his nani who is seriously ill, fearing death and impermanence",
+    "lesson_hinglish": "Aatma kabhi marta nahi, sirf shareer badalta hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, meri nani bahut beemar hain. Mujhe lagta hai sab kuch khatam ho jayega. Maut se bahut dar lagta hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Samajh sakta hoon Arjun. Par ek baat bataun?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Kya Krishna? Maut toh sach hai na... sabko ek din jaana hai."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekh, jaise purane kapde utaar kar naye pehnते hain, waise hi aatma ek shareer chodkar doosra leta hai. Tu, main, teri nani — hamesha the, hamesha rahenge."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:53:57.472Z"
+  },
+  {
+    "verse_id": "2.13",
+    "chapter_number": 2,
+    "verse_number": 13,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा।\n\nतथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति।।2.13।।\n ",
+    "transliteration": "dehino ’smin yathā dehe kaumāraṁ yauvanaṁ jarā\ntathā dehāntara-prāptir dhīras tatra na muhyati\n",
+    "translation_hindi": "।।2.13।। देहधारीके इस मनुष्यशरीरमें जैसे बालकपन, जवानी और वृद्धावस्था होती है, ऐसे ही देहान्तरकी प्राप्ति होती है। उस विषयमें धीर मनुष्य मोहित नहीं होता।\n ",
+    "translation_english": "Just as the self associated with a body passes through childhood, youth, and old age, so too, at death, it passes into another body. A wise man is not deluded by that.",
+    "scenario": "Arjun is worried seeing his nani getting old and weak, scared of losing her",
+    "lesson_hinglish": "Shareer badalta hai, atma nahi. Yeh pakki baat hai.",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, nani ko dekh kar bahut darr lagta hai. Pehle kitni mazboot thi, ab kitni kamzor ho gayi hain."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Samajhta hoon. Par tu ek baat bata, teri nani wahi hain na jo pehle thi?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Haan woh toh hain, par shareer toh badal gaya na? Aur ek din..."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Jaise bachpan se jawani, jawani se budhapa aaya, aise hi aatma naya shareer legi. Kapde purane hue toh badal lete hain na?"
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:54:08.224Z"
+  },
+  {
+    "verse_id": "2.14",
+    "chapter_number": 2,
+    "verse_number": 14,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः।\n\nआगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत।।2.14।।\n ",
+    "transliteration": "mātrā-sparśhās tu kaunteya śhītoṣhṇa-sukha-duḥkha-dāḥ\nāgamāpāyino ’nityās tans-titikṣhasva bhārata\n",
+    "translation_hindi": "।।2.14।। हे कुन्तीनन्दन! इन्द्रियोंके जो विषय (जड पदार्थ) हैं, वो तो शीत (अनुकूलता) और उष्ण (प्रतिकूलता) - के द्वारा सुख और दुःख देनेवाले हैं तथा आने-जानेवाले और अनित्य हैं। हे भरतवंशोद्भव अर्जुन! उनको तुम सहन करो।\n ",
+    "translation_english": "The contact of the senses with their objects, O Arjuna, gives rise to feelings of cold and heat, pleasure and pain. They come and go, never lasting long. Endure them, O Arjuna.",
+    "scenario": "Arjun is stressed because his college result was excellent but now his next exam is approaching and he's worried about maintaining performance",
+    "lesson_hinglish": "Sukh-dukh toh aate-jaate rehte hain, inka swagat karo, chipko mat",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, pichhle exam mein bahut acche marks aaye the. Sab khush the. Ab phir se exam aa raha hai aur mujhe darr lag raha hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh woh khushi ab tension mein badal gayi?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Haan! Pehle failure ka darr tha, ab success kho jaane ka darr hai. Yeh toh aur bhi mushkil hai!"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Mausam ki tarah hai yeh sab, Arjun. Garmi aayi toh jaayegi, sardi aayi toh jaayegi. Dono ka swagat karo, kisi se chipko mat. Bas apna kaam karte raho."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:54:31.086Z"
+  },
+  {
+    "verse_id": "2.15",
+    "chapter_number": 2,
+    "verse_number": 15,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "यं हि न व्यथयन्त्येते पुरुषं पुरुषर्षभ।\n\nसमदुःखसुखं धीरं सोऽमृतत्वाय कल्पते।।2.15।।\n ",
+    "transliteration": "yaṁ hi na vyathayantyete puruṣhaṁ puruṣharṣhabha\nsama-duḥkha-sukhaṁ dhīraṁ so ’mṛitatvāya kalpate\n",
+    "translation_hindi": "।।2.15।। कारण कि हे पुरुषोंमें श्रेष्ठ अर्जुन! सुख-दुःखमें सम रहनेवाले जिस धीर मनुष्यको ये मात्रास्पर्श (पदार्थ) व्यथित (सुखी-दुःखी) नहीं कर पाते, वह अमर होनेमें समर्थ हो जाता है अर्थात् वह अमर हो जाता है।\n ",
+    "translation_english": "For, he whom these do not affect, O chief of men, and to whom pain and pleasure are equal - that steadfast man alone is worthy of immortality.",
+    "scenario": "Arjun is upset because his college result came late and now relatives are taunting him while his friend got praised",
+    "lesson_hinglish": "Sukh-dukh dono aate-jaate hain, hila mat. Dhairya rakh.",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, mere result mein thodi der lagi toh sab taane de rahe hain. Dost ka aaya toh uski tareef. Yeh sab dekh ke bahut bura lagta hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Samajh sakta hoon Arjun. Logon ki baatein toh chhoo jaati hain na dil ko."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Toh phir kya karoon? Yeh sab sunke kaise shaant rahoon?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekho, garmi mein dhoop aur sardi mein thand aati-jaati hai na? Waise hi tareef-taana bhi. Jo dono mein dheer rahe, woh asli mazboot hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:54:42.595Z"
+  },
+  {
+    "verse_id": "2.16",
+    "chapter_number": 2,
+    "verse_number": 16,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "नासतो विद्यते भावो नाभावो विद्यते सतः।\n\nउभयोरपि दृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः।।2.16।।\n ",
+    "transliteration": "nāsato vidyate bhāvo nābhāvo vidyate sataḥ\nubhayorapi dṛiṣhṭo ’nta stvanayos tattva-darśhibhiḥ\n",
+    "translation_hindi": "।।2.16।। (टिप्पणी प0 55) असत् का तो भाव (सत्ता) विद्यमान नहीं है और सत् का अभाव विद्यमान नहीं है, तत्त्वदर्शी महापुरुषोंने इन दोनोंका ही अन्त अर्थात् तत्त्व देखा है।\n ",
+    "translation_english": "The unreal never comes into being, the real never ceases to be. The truth about these two is seen by the seers.",
+    "scenario": "Arjun is worried about his changing friendship after his best friend got into a different college",
+    "lesson_hinglish": "Jo asli hai woh kabhi khatam nahi hota, jo jhoota tha woh kabhi tha hi nahi",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, mera sabse accha dost college change hone ke baad bilkul badal gaya. Lagta hai hamari dosti hi jhooti thi."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tu soch raha hai ki jo tha woh ab nahi raha?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Haan! Pehle roz milte the, ab mahine mein ek baar bhi baat nahi hoti. Sab kuch badal gaya na?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, sona asli hai toh mehenge daam mein bhi sona hi rahega, saste mein bhi. Nakal sona hai toh pehle din se hi nakal tha, bas ab dikh gaya."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:54:53.703Z"
+  },
+  {
+    "verse_id": "2.17",
+    "chapter_number": 2,
+    "verse_number": 17,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "अविनाशि तु तद्विद्धि येन सर्वमिदं ततम्।\n\nविनाशमव्ययस्यास्य न कश्चित् कर्तुमर्हति।।2.17।।\n ",
+    "transliteration": "avināśhi tu tadviddhi yena sarvam idaṁ tatam\nvināśham avyayasyāsya na kaśhchit kartum arhati\n",
+    "translation_hindi": "।।2.17।। अविनाशी तो उसको जान, जिससे यह सम्पूर्ण संसार व्याप्त है। इस अविनाशीका विनाश कोई भी नहीं कर सकता।\n ",
+    "translation_english": "Know that to be indestructible by which all this is pervaded. No one can cause the destruction of this immutable.",
+    "scenario": "Arjun is upset after his dadi passes away, feeling like everything he loved is gone",
+    "lesson_hinglish": "Jo sab mein vyaapt hai, woh kabhi mit-ta nahi",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, dadi chali gayi. Unki baatein, unka pyaar... sab khatam ho gaya. Lagta hai kuch bacha hi nahi."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Tumhe aisa lag raha hai kyunki dard abhi taaza hai, Arjun."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Toh kya unka pyaar aur aashirwaad bhi chala gaya? Sab kuch toh khatam ho jaata hai na?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekho, diya bujh jaaye par roshni pura kamra chhod gayi hoti hai. Jo sab mein vyaapt hai, woh kabhi mit-ta nahi."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:55:03.397Z"
+  },
+  {
+    "verse_id": "2.18",
+    "chapter_number": 2,
+    "verse_number": 18,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "अन्तवन्त इमे देहा नित्यस्योक्ताः शरीरिणः।\n\nअनाशिनोऽप्रमेयस्य तस्माद्युध्यस्व भारत।।2.18।।\n ",
+    "transliteration": "antavanta ime dehā nityasyoktāḥ śharīriṇaḥ\nanāśhino ’prameyasya tasmād yudhyasva bhārata\n",
+    "translation_hindi": "।।2.18।। अविनाशी, अप्रमेय और नित्य रहनेवाले इस शरीरी के ये देह अन्तवाले कहे गये हैं। इसलिये हे अर्जुन! तुम युद्ध करो।\n ",
+    "translation_english": "These bodies of the Jiva (the embodied self) are said to have an end, while the Jiva itself is eternal, indestructible, and incomprehensible. Therefore, fight, O Bharata (Arjuna).",
+    "scenario": "Arjun is worried about his dadi's declining health and can't focus on his upcoming exam",
+    "lesson_hinglish": "Sharir toh badalta hai, atma hamesha rahengi. Apna kaam karo.",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, dadi ki tabiyat bahut kharab hai. Main padh nahi pa raha. Bas unke baare mein sochta rehta hoon."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Samajhta hoon Arjun. Dadi se bohot pyaar hai na tumhe?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Haan Krishna. Lekin agar unko kuch ho gaya toh? Yeh soch ke hi dar lagta hai."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "warm_smile",
+        "text": "Dekho, jaise purane kapde utar ke naye pehente hain, waise hi sharir badalta hai. Dadi ki aatma toh hamesha rahegi. Tum apna exam do."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:55:13.960Z"
+  },
+  {
+    "verse_id": "2.19",
+    "chapter_number": 2,
+    "verse_number": 19,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "य एनं वेत्ति हन्तारं यश्चैनं मन्यते हतम्।\n\nउभौ तौ न विजानीतो नायं हन्ति न हन्यते।।2.19।।\n ",
+    "transliteration": "ya enaṁ vetti hantāraṁ yaśh chainaṁ manyate hatam\nubhau tau na vijānīto nāyaṁ hanti na hanyate\n",
+    "translation_hindi": "।।2.19।। जो मनुष्य इस अविनाशी शरीरीको मारनेवाला मानता है और जो मनुष्य इसको मरा मानता है, वे दोनों ही इसको नहीं जानते; क्योंकि यह न मारता है और न मारा जाता है।\n ",
+    "translation_english": "He who considers It (the self) to be the slayer, and he who thinks of It as slain—both are ignorant. For, the self neither slays nor is being slain.",
+    "scenario": "Arjun feels guilty thinking his harsh words during a fight permanently hurt his best friend",
+    "lesson_hinglish": "Asli cheez — teri aatma — na kisi ko toda sakti hai, na toot sakti hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, main apne best friend se bahut bura lad gaya tha. Lagta hai maine usko andar se tod diya. Yeh guilt khatam hi nahi ho raha."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Haan, shabd toh kaante ki tarah chubh sakte hain. Par ek baat samjho Arjun..."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Kya matlab? Maine jo kaha woh toh usko dukh zaroor diya hoga na?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Jaise barish aayi-gayi, par dharti wahi rahi — waise hi tumhare shabd uske man ko chu sakte hain, par uski aatma akhand hai. Woh na toot sakti hai, na tooti ja sakti hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:55:25.742Z"
+  },
+  {
+    "verse_id": "2.20",
+    "chapter_number": 2,
+    "verse_number": 20,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "न जायते म्रियते वा कदाचि\n\nन्नायं भूत्वा भविता वा न भूयः।\n\nअजो नित्यः शाश्वतोऽयं पुराणो\n\nन हन्यते हन्यमाने शरीरे।।2.20।।\n ",
+    "transliteration": "na jāyate mriyate vā kadāchin\nnāyaṁ bhūtvā bhavitā vā na bhūyaḥ\najo nityaḥ śhāśhvato ’yaṁ purāṇo\nna hanyate hanyamāne śharīre\n",
+    "translation_hindi": "।।2.20।। यह शरीरी न कभी जन्मता है और न मरता है तथा यह उत्पन्न होकर फिर होनेवाला नहीं है। यह जन्मरहित, नित्य-निरन्तर रहनेवाला, शाश्वत और पुराण (अनादि) है। शरीरके मारे जानेपर भी यह नहीं मारा जाता।\n ",
+    "translation_english": "It is never born; it never dies; having come into existence once, it never ceases to exist. Unborn, eternal, perpetual, and primordial, it is not destroyed when the body is destroyed.",
+    "scenario": "Arjun is devastated after his beloved dadi passed away last month and can't stop grieving",
+    "lesson_hinglish": "Shareer badalta hai, lekin aatma hamesha rahe hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, meri dadi chali gayi. Lagta hai sab khatam ho gaya. Unhe wapas kaise laayein?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Samajh sakta hoon Arjun. Pyaar karne waalon ko khona bahut dukh deta hai."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Toh phir kaise maanun ki woh hain? Unka shareer toh nahi raha na?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekho, jaise purane kapde utaar kar naye pehente hain, waise hi aatma shareer badal leti hai. Aatma kabhi marta nahi, sirf roop badalta hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:55:36.289Z"
+  },
+  {
+    "verse_id": "2.21",
+    "chapter_number": 2,
+    "verse_number": 21,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "वेदाविनाशिनं नित्यं य एनमजमव्ययम्।\n\nकथं स पुरुषः पार्थ कं घातयति हन्ति कम्।।2.21।।\n ",
+    "transliteration": "vedāvināśhinaṁ nityaṁ ya enam ajam avyayam\nkathaṁ sa puruṣhaḥ pārtha kaṁ ghātayati hanti kam\n",
+    "translation_hindi": "।।2.21।। हे पृथानन्दन! जो मनुष्य इस शरीरीको अविनाशी, नित्य, जन्मरहित और अव्यय जानता है, वह कैसे किसको मारे और कैसे किसको मरवाये?\n ",
+    "translation_english": "He who knows this self to be indestructible, unborn, unchanging, and thus eternal—how, O Arjuna, does he cause anyone to be killed, and whom does he kill?",
+    "scenario": "Arjun feels guilty after a heated fight with his younger brother, thinking he 'ruined' him emotionally",
+    "lesson_hinglish": "Aatma ko koi nuksaan nahi pohcha sakta, sirf shareer badalta hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, kal chhote bhai se bahut bura lad gaya. Usko itna bura laga... lagta hai maine use andar se tod diya."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Tujhe uski chinta hai, yeh achhi baat hai Arjun."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Par kaise sudharu? Maine to uske dil ko hi ghaayal kar diya na?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Kapde phaad sakte hain, par jo andar pehne khada hai, use koi chu bhi nahi sakta. Aatma amar hai. Rishta sudharne pe dhyaan de."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:55:47.350Z"
+  },
+  {
+    "verse_id": "2.22",
+    "chapter_number": 2,
+    "verse_number": 22,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "वासांसि जीर्णानि यथा विहाय\n\nनवानि गृह्णाति नरोऽपराणि।\n\nतथा शरीराणि विहाय जीर्णा\n\nन्यन्यानि संयाति नवानि देही।।2.22।।\n ",
+    "transliteration": "vāsānsi jīrṇāni yathā vihāya\nnavāni gṛihṇāti naro ’parāṇi\ntathā śharīrāṇi vihāya jīrṇānya\nnyāni sanyāti navāni dehī\n",
+    "translation_hindi": "।।2.22।। मनुष्य जैसे पुराने कपड़ोंको छोड़कर दूसरे नये कपड़े धारण कर लेता है, ऐसे ही देही पुराने शरीरोंको छोड़कर दूसरे नये शरीरोंमें चला जाता है।\n ",
+    "translation_english": "As a man casts off worn-out garments and puts on new ones, so does the embodied self cast off its worn-out bodies and enter into new ones.",
+    "scenario": "Arjun is mourning his grandmother's death and can't stop crying",
+    "lesson_hinglish": "Aatma sharir badalta hai, purane kapde ki tarah — marta nahi",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, dadi chali gayi... ab kabhi nahi milegi. Yeh soch ke hi rona aa jaata hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Tumhara pyaar samajhta hoon Arjun. Par ek baat bataaun?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Kya baat? Woh toh ab hain hi nahi... sharir khatam ho gaya."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Jaise tu purane kurte chhod ke naye pehen leta hai, waise hi aatma purana sharir chhod ke naya le leti hai. Woh gayi nahi, sirf kapde badle hain."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:55:57.383Z"
+  },
+  {
+    "verse_id": "2.23",
+    "chapter_number": 2,
+    "verse_number": 23,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः।\n\nन चैनं क्लेदयन्त्यापो न शोषयति मारुतः।।2.23।।\n ",
+    "transliteration": "nainaṁ chhindanti śhastrāṇi nainaṁ dahati pāvakaḥ\nna chainaṁ kledayantyāpo na śhoṣhayati mārutaḥ\n",
+    "translation_hindi": "।।2.23।। शस्त्र इस शरीरीको काट नहीं सकते, अग्नि इसको जला नहीं सकती, जल इसको गीला नहीं कर सकता और वायु इसको सुखा नहीं सकती।\n ",
+    "translation_english": "Weapons cannot cleave It, fire cannot burn It, waters cannot wet It, and wind cannot dry It.",
+    "scenario": "Arjun feels crushed after a brutal personal attack from a close friend during a fight",
+    "lesson_hinglish": "Teri asal pehchaan kabhi mit nahi sakti, chahe koi kuch bhi bole",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, mere sabse achhe dost ne mujhe itni buri baatein boli... lagta hai main sach mein waisa hi hoon. Toot gaya hoon andar se."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Shabdon se dard hota hai Arjun, yeh samajhta hoon. Par ek baat bataaun?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Kya baat? Usne jo bola, woh mere dimaag se nikal hi nahi raha... lagta hai main badal gaya."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Sone ko pathar se maar le, aag mein daal de — sona rahega. Teri asli pehchaan bhi aise hi hai, koi shabd ya haalat nahi badal sakte."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:56:09.059Z"
+  },
+  {
+    "verse_id": "2.24",
+    "chapter_number": 2,
+    "verse_number": 24,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "अच्छेद्योऽयमदाह्योऽयमक्लेद्योऽशोष्य एव च।\n\nनित्यः सर्वगतः स्थाणुरचलोऽयं सनातनः।।2.24।।\n ",
+    "transliteration": "achchhedyo ’yam adāhyo ’yam akledyo ’śhoṣhya eva cha\nnityaḥ sarva-gataḥ sthāṇur achalo ’yaṁ sanātanaḥ\n",
+    "translation_hindi": "।।2.24।। यह शरीरी काटा नहीं जा सकता, यह जलाया नहीं जा सकता, यह गीला नहीं किया जा सकता और यह सुखाया भी नहीं जा सकता। कारण कि यह नित्य रहनेवाला सबमें परिपूर्ण, अचल, स्थिर स्वभाववाला और अनादि है।\n ",
+    "translation_english": "It cannot be cleaved; It cannot be burned; It cannot be wetted, and It cannot be dried; It is eternal, all-pervasive, stable, immovable, and primordial.",
+    "scenario": "Arjun feels broken after his college teacher publicly insulted him in front of the whole class",
+    "lesson_hinglish": "Teri aatma ko koi tod nahi sakta, tu andar se akhand hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, aaj class mein sir ne sabke saamne mujhe itna bura bola, lagta hai mai toot gaya hoon. Khud pe vishwas hi nahi raha."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Koi tumhe todne ki koshish kar raha hai, yeh samajh aa raha hai."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Toh kya karun? Andar se sach mein lagne laga hai ki mai kuch nahi hoon."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekho, patthar ko chahe kitna bhi maaro, uski asliyat nahi badti. Tumhari aatma bhi aisi hai — na toot sakti, na jal sakti. Shabdon se tera asal swaroop nahi badal sakta."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:56:20.945Z"
+  },
+  {
+    "verse_id": "2.25",
+    "chapter_number": 2,
+    "verse_number": 25,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "अव्यक्तोऽयमचिन्त्योऽयमविकार्योऽयमुच्यते।\n\nतस्मादेवं विदित्वैनं नानुशोचितुमर्हसि।।2.25।।\n ",
+    "transliteration": "avyakto ’yam achintyo ’yam avikāryo ’yam uchyate\ntasmādevaṁ viditvainaṁ nānuśhochitum arhasi\n",
+    "translation_hindi": "।।2.25।। यह देही प्रत्यक्ष नहीं दीखता, यह चिन्तनका विषय नहीं है और यह निर्विकार कहा जाता है। अतः इस देहीको ऐसा जानकर शोक नहीं करना चाहिये।\n ",
+    "translation_english": "This (self) is said to be unmanifest, inconceivable, and unchanging. Therefore, knowing it thus, it does not befit you to grieve.",
+    "scenario": "Arjun is worried about his dadi's deteriorating health and upcoming loss",
+    "lesson_hinglish": "Jo asli hai wo kabhi badalta nahi, sirf upar se dikhta hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, dadi ki tabiyat bohot kharab ho gayi hai. Sochta hoon ki wo chali jayegi toh sab kuch badal jayega."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Tumhari chinta samajhta hoon Arjun. Par ek baat samjho."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Kya baat? Unka jaana toh pakka hai na, yahi dar lagta hai."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Jaise nadi ka paani badhta-ghatta hai par nadi wahin rehti hai, waise hi shareer badalta hai par aatma humesha ek jaisi. Wo asli cheez kabhi nahi jaati."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:56:31.485Z"
+  },
+  {
+    "verse_id": "2.26",
+    "chapter_number": 2,
+    "verse_number": 26,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "अथ चैनं नित्यजातं नित्यं वा मन्यसे मृतम्।\n\nतथापि त्वं महाबाहो नैवं शोचितुमर्हसि।।2.26।।\n ",
+    "transliteration": "atha chainaṁ nitya-jātaṁ nityaṁ vā manyase mṛitam\ntathāpi tvaṁ mahā-bāho naivaṁ śhochitum arhasi\n",
+    "translation_hindi": "।।2.26।। हे महाबाहो ! अगर तुम इस देहीको नित्य पैदा होनेवाला अथवा नित्य मरनेवाला भी मानो, तो भी तुम्हें इस प्रकार शोक नहीं करना चाहिये।\n ",
+    "translation_english": "Or, if you consider this self as constantly being born and constantly dying, O mighty-armed one, it still does not become you to feel grief.",
+    "scenario": "Arjun is grieving his dadi's death, unable to move on from the loss",
+    "lesson_hinglish": "Jo hona hai woh hoga hi — isme rone se kya fayda?",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, dadi ke jaane ke baad sab soona lagta hai. Main kaise bhool jaun unko? Dil nahi maanta."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Tumhara dukh samajhta hoon Arjun. Par ek baat batao — tum kya maante ho maut ke baare mein?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Matlab? Maut toh... ant hai na sab kuch ka. Isliye toh dard hota hai."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Chahe maut ant ho ya cycle, jo hona tha woh hua. Barish aayegi toh bheegoge — isme rona nahi, chalna seekho."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:56:42.952Z"
+  },
+  {
+    "verse_id": "2.27",
+    "chapter_number": 2,
+    "verse_number": 27,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "जातस्य हि ध्रुवो मृत्युर्ध्रुवं जन्म मृतस्य च।\n\nतस्मादपरिहार्येऽर्थे न त्वं शोचितुमर्हसि।।2.27।।\n ",
+    "transliteration": "jātasya hi dhruvo mṛityur dhruvaṁ janma mṛitasya cha\ntasmād aparihārye ’rthe na tvaṁ śhochitum arhasi\n",
+    "translation_hindi": "।।2.27।। क्योंकि पैदा हुएकी जरूर मृत्यु होगी और मरे हुएका जरूर जन्म होगा। इस (जन्म-मरण-रूप परिवर्तन के प्रवाह) का परिहार अर्थात् निवारण नहीं हो सकता। अतः इस विषयमें तुम्हें शोक नहीं करना चाहिये।\n ",
+    "translation_english": "For, death is certain for the born, and rebirth is certain for the dead; therefore, you should not grieve for what is inevitable.",
+    "scenario": "Arjun is grieving deeply after his beloved dadi passed away last month",
+    "lesson_hinglish": "Jo aana hai aayega, jo jaana hai jayega — yeh pakka hai.",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, dadi chali gayi. Ab unke bina ghar soona lagta hai. Roz unki yaad aati hai aur dil bahut dukh hota hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Tumhara dukh samajhta hoon Arjun. Pyaar karne walon ko yaad karna swabhavik hai."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Toh kya karu? Yeh dard kaise sahun? Kab tak rota rahun?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekho, jo mausam aaya hai jaayega, aur phir naya mausam aayega — yeh niyam hai. Isi tarah janam aur maut bhi tay hai. Jise badal nahi sakte, use dil mein dukh banake mat rakho."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:56:54.469Z"
+  },
+  {
+    "verse_id": "2.28",
+    "chapter_number": 2,
+    "verse_number": 28,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "अव्यक्तादीनि भूतानि व्यक्तमध्यानि भारत।\n\nअव्यक्तनिधनान्येव तत्र का परिदेवना।।2.28।।\n ",
+    "transliteration": "avyaktādīni bhūtāni vyakta-madhyāni bhārata\navyakta-nidhanānyeva tatra kā paridevanā\n",
+    "translation_hindi": "।।2.28।। हे भारत ! सभी प्राणी जन्मसे पहले अप्रकट थे और मरनेके बाद अप्रकट हो जायँगे, केवल बीचमें ही प्रकट दीखते हैं। अतः इसमें शोक करनेकी बात ही क्या है?\n ",
+    "translation_english": "O Arjuna, beings have an unknown beginning, a known middle, and an unknown end. What is there to grieve about in all this?",
+    "scenario": "Arjun is grieving deeply after his dadi's death, unable to accept the loss",
+    "lesson_hinglish": "Jo aaya hai woh jaayega — beech ka samay hi asli hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, dadi ke jaane ke baad sab khaali khaali lagta hai. Kyun hota hai yeh sab? Kyun log chale jaate hain?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Samajhta hoon Arjun. Pyaar karte the na bahut usse?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Haan... par agar jaana hi tha toh aaye hi kyun? Yeh sab bekaar lagta hai."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "warm_smile",
+        "text": "Dekho, railway platform pe gaadi aati hai, kuch der rukti hai, phir chali jaati hai. Beech mein jo milna hua, wahi toh asli cheez hai na?"
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:57:04.471Z"
+  },
+  {
+    "verse_id": "2.29",
+    "chapter_number": 2,
+    "verse_number": 29,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "आश्चर्यवत्पश्यति कश्चिदेन\n\nमाश्चर्यवद्वदति तथैव चान्यः।\n\nआश्चर्यवच्चैनमन्यः श्रृणोति\n\nश्रुत्वाप्येनं वेद न चैव कश्चित्।।2.29।।\n ",
+    "transliteration": "āśhcharya-vat paśhyati kaśhchid enan\nāśhcharya-vad vadati tathaiva chānyaḥ\nāśhcharya-vach chainam anyaḥ śhṛiṇoti\nśhrutvāpyenaṁ veda na chaiva kaśhchit\n",
+    "translation_hindi": "।।2.29।। कोई इस शरीरीको आश्चर्यकी तरह देखता है और वैसे ही अन्य कोई इसका आश्चर्यकी तरह वर्णन करता है तथा अन्य कोई इसको आश्चर्यकी तरह सुनता है; और इसको सुनकर भी कोई नहीं जानता। अर्थात यह शरीरी दुर्विज्ञेय है। ",
+    "translation_english": "One regards This (self) as a wonder; another speaks of It as a wonder; yet another hears of It as a wonder; and even after hearing of It, one does not know It.",
+    "scenario": "Arjun feels confused hearing different spiritual ideas from family, friends, and social media but still doesn't truly understand",
+    "lesson_hinglish": "Aatma ko samajhna asaan nahi, sunne se nahi, anubhav se aata hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Krishna, sab log alag-alag baatein karte hain — papa mandir jaane ko kehte, dost meditation ka, relatives karma ka. Kuch samajh nahi aata!"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "gentle_smile",
+        "text": "Aur tum sabki sunke aur zyada uljhe ho na?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "frustrated",
+        "text": "Haan! Itna padha, suna, lekin lagta hai kuch jaana hi nahi. Yeh sab itna mushkil kyun hai?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Aatma ek ajeeb cheez hai Arjun — kitni baar recipe padh lo, jab tak khud haath se roti nahi banaoge, pakana nahi aayega. Yeh jaanna nahi, jeena hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:57:16.029Z"
+  },
+  {
+    "verse_id": "2.30",
+    "chapter_number": 2,
+    "verse_number": 30,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "देही नित्यमवध्योऽयं देहे सर्वस्य भारत।\n\nतस्मात्सर्वाणि भूतानि न त्वं शोचितुमर्हसि।।2.30।।\n ",
+    "transliteration": "dehī nityam avadhyo ’yaṁ dehe sarvasya bhārata\ntasmāt sarvāṇi bhūtāni na tvaṁ śhochitum arhasi\n",
+    "translation_hindi": "।।2.30।। हे भरतवंशोद्भव अर्जुन! सबके देहमें यह देही नित्य ही अवध्य है। इसलिये सम्पूर्ण प्राणियोंके लिये अर्थात् किसी भी प्राणीके लिये तुम्हें शोक नहीं करना चाहिये।\n ",
+    "translation_english": "The self in the body, O Arjuna, is eternal and indestructible. This is the case for all selves in all bodies. Therefore, it is not fitting for you to feel grief for any being.",
+    "scenario": "Arjun is devastated after his younger cousin's sudden death in an accident",
+    "lesson_hinglish": "Aatma amar hai, sharir nahi — gham asli chiz par nahi hona chahiye",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, mera chhota bhai chala gaya accident mein. Itna achha tha, poora ghar soona lag raha hai. Main kaise soch ke jiyun?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Dukh swabhavik hai Arjun, par yeh soch — woh sirf sharir tha ya kuch aur bhi?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Matlab? Sharir toh chala gaya na? Uske bina kaise kahun woh hai?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Kapde puraane hue toh badal diye, par jo pehnta hai woh toh hai na? Aatma kabhi marta nahi. Gham uss par nahi hona chahiye jo amar hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:57:27.314Z"
+  },
+  {
+    "verse_id": "2.31",
+    "chapter_number": 2,
+    "verse_number": 31,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "स्वधर्ममपि चावेक्ष्य न विकम्पितुमर्हसि।\n\nधर्म्याद्धि युद्धाछ्रेयोऽन्यत्क्षत्रियस्य न विद्यते।।2.31।।\n ",
+    "transliteration": "swa-dharmam api chāvekṣhya na vikampitum arhasi\ndharmyāddhi yuddhāch chhreyo ’nyat kṣhatriyasya na vidyate\n",
+    "translation_hindi": "।।2.31।। अपने स्वधर्म (क्षात्रधर्म) को देखकर भी तुम्हें विकम्पित अर्थात् कर्तव्य-कर्मसे विचलित नहीं होना चाहिये; क्योंकि धर्ममय युद्धसे बढ़कर क्षत्रियके लिये दूसरा कोई कल्याणकारक कर्म नहीं है।\n ",
+    "translation_english": "Further, considering also your own duty, it does not befit you to waver. For, to a Kshatriya, there is no greater good than a righteous war.",
+    "scenario": "Arjun is avoiding his family responsibility to take care of aging parents because friends say he should focus on his own life first",
+    "lesson_hinglish": "Apna farz nibhana chhodo mat — wahi tumhare liye sabse bada kalyan hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Krishna, papa-mummy ki zimmedaari mujhe bojh lag rahi hai. Dost kehte hain pehle khud ko dekho, apni life jiyo."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Dost sahi bol rahe hain ya galat, yeh toh baad ki baat hai Arjun."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "questioning",
+        "text": "Toh main kya dekhu? Sabki sunte rahe toh apna kya hoga?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Beta ne maa-baap ki seva chhodi, toh uski apni neend bhi chhin jayegi. Apna farz nibhana hi sabse bada sukh hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:57:38.259Z"
+  },
+  {
+    "verse_id": "2.32",
+    "chapter_number": 2,
+    "verse_number": 32,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "यदृच्छया चोपपन्नं स्वर्गद्वारमपावृतम्।\n\nसुखिनः क्षत्रियाः पार्थ लभन्ते युद्धमीदृशम्।।2.32।।\n ",
+    "transliteration": "yadṛichchhayā chopapannaṁ swarga-dvāram apāvṛitam\nsukhinaḥ kṣhatriyāḥ pārtha labhante yuddham īdṛiśham\n",
+    "translation_hindi": "।।2.32।। अपने-आप प्राप्त हुआ युद्ध खुला हुआ स्वर्गका दरवाजा भी है। हे पृथानन्दन ! वे क्षत्रिय बड़े सुखी (भाग्यशाली) हैं, जिनको ऐसा युद्ध प्राप्त होता है।\n ",
+    "translation_english": "Happy are the Ksatriyas, O Arjuna, to whom such a war comes of its own accord; it opens the gates to heaven.",
+    "scenario": "Arjun gets unexpected chance to represent college in district cricket match",
+    "lesson_hinglish": "Jo mauka khud aaye, woh bhagya hai — bas pakad le",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Krishna, mujhe galti se district match mein chance mil gaya. Main toh reserve player tha, kisi aur ki injury ki wajah se khel raha hoon."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "gentle_smile",
+        "text": "Toh kya hua? Mauka mila na, galti se hi sahi."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Par yeh toh deserve nahi kiya maine. Log sochenge flukey hai sab."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Khet mein jab baarish apne-aap aaye, toh kisaan yeh nahi poochta ki deserve karta hoon ya nahi. Bas fasal ugaa leta hai. Mauka aaya hai beta, pakad le!"
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:57:58.934Z"
+  },
+  {
+    "verse_id": "2.33",
+    "chapter_number": 2,
+    "verse_number": 33,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "अथ चैत्त्वमिमं धर्म्यं संग्रामं न करिष्यसि।\n\nततः स्वधर्मं कीर्तिं च हित्वा पापमवाप्स्यसि।।2.33।।\n ",
+    "transliteration": "atha chet tvam imaṁ dharmyaṁ saṅgrāmaṁ na kariṣhyasi\ntataḥ sva-dharmaṁ kīrtiṁ cha hitvā pāpam avāpsyasi\n",
+    "translation_hindi": "।।2.33।। अब अगर तू यह धर्ममय युद्ध नहीं करेगा,  तो अपने धर्म और कीर्तिका त्याग करके पापको प्राप्त होगा।\n ",
+    "translation_english": "But if you do not fight this righteous war, you will be turning away from your duty and honor, and will incur sin.",
+    "scenario": "Arjun is avoiding confronting his friend who cheated him in a group project, afraid of creating drama",
+    "lesson_hinglish": "Sahi baat na karne se izzat aur apna dharm dono kho jaate hain",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, mere dost ne group project mein mera kaam apne naam se dikha diya. Par main chup rehta hoon... jhagda nahi karna chahta."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Samajhta hoon. Lekin chup rehne se shanti milegi ya zimedaari se bhaagna hai?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Par agar bola, toh sab kahenge main drama kar raha hoon. Meri hi badnaami hogi na?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekh Arjun, jo khet ki raksha nahi karta, uska khud ka naam kharab hota hai. Sahi cheez ke liye awaaz uthana paap nahi, chuppi paap hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:58:10.717Z"
+  },
+  {
+    "verse_id": "2.34",
+    "chapter_number": 2,
+    "verse_number": 34,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "अकीर्तिं चापि भूतानि कथयिष्यन्ति तेऽव्ययाम्।\n\nसंभावितस्य चाकीर्तिर्मरणादतिरिच्यते।।2.34।।\n ",
+    "transliteration": "akīrtiṁ chāpi bhūtāni\nkathayiṣhyanti te ’vyayām\nsambhāvitasya chākīrtir\nmaraṇād atirichyate\n",
+    "translation_hindi": "।।2.34।। और सब प्राणी भी तेरी सदा रहनेवाली अपकीर्तिका कथन अर्थात निंदा करेंगे। वह अपकीर्ति सम्मानित मनुष्यके लिये मृत्युसे भी बढ़कर दुःखदायी होती है।\n ",
+    "translation_english": "Further, people will speak ill of you for all time, and for one accustomed to being honored, dishonor is worse than death.",
+    "scenario": "Arjun is afraid to stand up for what's right because relatives will taunt and criticize his family's izzat",
+    "lesson_hinglish": "Galat chup raho ya sahi bolke badnaam — izzat bach hi nahi sakti",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, maine college mein galat dekha par kuch nahi bola. Agar bolun toh sab mujhe aur ghar walon ko sunayenge. Izzat ki baat hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tu chup raha kyunki log kya kahenge?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Haan, agar bolun toh badnaam hoon. Chup raha toh koi kuch nahi kahega na?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, doodh wala agar doodh mein paani milaye aur tu chup rahe, toh teri izzat waise bhi chali jayegi. Galat ke saamne chup rehna khud beizzati hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:58:22.282Z"
+  },
+  {
+    "verse_id": "2.35",
+    "chapter_number": 2,
+    "verse_number": 35,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "भयाद्रणादुपरतं मंस्यन्ते त्वां महारथाः।\n\nयेषां च त्वं बहुमतो भूत्वा यास्यसि लाघवम्।।2.35।।\n ",
+    "transliteration": "bhayād raṇād uparataṁ mansyante tvāṁ mahā-rathāḥ\nyeṣhāṁ cha tvaṁ bahu-mato bhūtvā yāsyasi lāghavam\n",
+    "translation_hindi": "।।2.35।।  महारथीलोग तुझे भयके कारण युद्धसे उपरत (हटा) हुआ मानेंगे। जिनकी धारणामें तू बहुमान्य हो चुका है, उनकी दृष्टिमें तू लघुताको प्राप्त हो जायगा।\n ",
+    "translation_english": "The great warriors will think that you have fled from battle out of fear. Those who held you in high esteem will now speak of you disparagingly.",
+    "scenario": "Arjun is avoiding a difficult college presentation because he fears being judged",
+    "lesson_hinglish": "Peeche hatne se log tumhari izzat nahi, kamzori yaad rakhenge",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, kal meri presentation hai par main bimaar hone ka bahana bana raha hoon. Galat bole toh sab hasenge, teacher ke saamne beizzati hogi."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh dar ke maare peeche hat jaoge?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Lekin agar fail ho gaya toh log mujhe kya kaheinge? Respect toh khatam ho jayegi na?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Beta, maidan se bhaagne waale ki izzat nahi, darpokhta hone ki baat yaad rehti hai. Haar-jeet toh khel hai, par peeche mudna kamzori ban jaati hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:58:33.254Z"
+  },
+  {
+    "verse_id": "2.36",
+    "chapter_number": 2,
+    "verse_number": 36,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "अवाच्यवादांश्च बहून् वदिष्यन्ति तवाहिताः।\n\nनिन्दन्तस्तव सामर्थ्यं ततो दुःखतरं नु किम्।।2.36।।\n ",
+    "transliteration": "avāchya-vādānśh cha bahūn vadiṣhyanti tavāhitāḥ\nnindantastava sāmarthyaṁ tato duḥkhataraṁ nu kim\n",
+    "translation_hindi": "।।2.36।। तेरे शत्रुलोग तेरी सार्मथ्यकी निन्दा करते हुए न कहनेयोग्य बहुत-से वचन भी कहेंगे। उससे बढ़कर और दुःखकी बात क्या होगी?\n ",
+    "translation_english": "Your enemies, slandering your prowess, will use words that should never be uttered. What could be more painful than that?",
+    "scenario": "Arjun is upset because classmates are mocking his failed attempt at college cricket selection",
+    "lesson_hinglish": "Log jo taane maarein, woh tumhari aukaat nahi, tumhara imtihaan hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, cricket selection mein nahi hua. Ab saare dost mazaak udate hain — bolte hain 'batting karna aata bhi hai ki nahi?' Bahut bura lagta hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Haan, jab log galat baatein karein, dil pe chot lagti hai. Samajh sakta hoon."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "frustrated",
+        "text": "Toh main kya karun? Unki baaton se zyada dard toh yahi hai ki mere hunar pe sawal uthaya jaa raha hai!"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, khet mein patthar phenkte hain log, toh ped ruk jaaye kya? Jo taane maarein, woh tumhara imtihaan hai, tumhari aukaat nahi."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:58:45.629Z"
+  },
+  {
+    "verse_id": "2.37",
+    "chapter_number": 2,
+    "verse_number": 37,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "हतो वा प्राप्स्यसि स्वर्गं जित्वा वा भोक्ष्यसे महीम्।\n\nतस्मादुत्तिष्ठ कौन्तेय युद्धाय कृतनिश्चयः।।2.37।।\n ",
+    "transliteration": "hato vā prāpsyasi swargaṁ jitvā vā bhokṣhyase mahīm\ntasmād uttiṣhṭha kaunteya yuddhāya kṛita-niśhchayaḥ\n",
+    "translation_hindi": "।।2.37।। अगर युद्धमें तू मारा जायगा तो तुझे स्वर्गकी प्राप्ति होगी और अगर युद्धमें तू जीत जायगा तो पृथ्वीका राज्य भोगेगा। अतः हे कुन्तीनन्दन! तू युद्धके लिये निश्चय करके खड़ा हो जा।\n ",
+    "translation_english": "If slain, you will win heaven; or if victorious, you will enjoy the earth. Therefore, arise, O Arjuna, resolved to fight.",
+    "scenario": "Arjun is scared to give his college presentation because he fears he'll either fail badly or people will judge him",
+    "lesson_hinglish": "Koshish mein koi nuksan nahi — ya seekhoge ya jeetoge.",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Krishna, kal mera presentation hai aur darr lag raha hai. Agar fail ho gaya toh sab hasenge, aur agar accha bhi gaya toh kya fark padega?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh dar kis baat ka hai — haarने ka ya jeetने ka?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Matlab? Dono mein toh kuch na kuch problem hai na?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Cricket khelne utar rahe ho toh — ya catch pakad loge ya fielding seekh loge. Dono mein faayda hi faayda. Toh fikar chodke khade ho jao!"
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:58:56.071Z"
+  },
+  {
+    "verse_id": "2.38",
+    "chapter_number": 2,
+    "verse_number": 38,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ।\n\nततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि।।2.38।।\n ",
+    "transliteration": "sukha-duḥkhe same kṛitvā lābhālābhau jayājayau\ntato yuddhāya yujyasva naivaṁ pāpam avāpsyasi\n",
+    "translation_hindi": "।।2.38।। जय-पराजय, लाभ-हानि और सुख-दुःखको समान करके फिर युद्धमें लग जा। इस प्रकार युद्ध करनेसे तू पापको प्राप्त नहीं होगा।\n ",
+    "translation_english": "Holding pleasure and pain, gain and loss, victory and defeat as equal, gird yourself up for the battle. Thus, you shall not incur any sin.",
+    "scenario": "Arjun is stressed about his college results coming out tomorrow, worried about failing while friends might pass",
+    "lesson_hinglish": "Result jo bhi ho, apna kaam puri mehnat se karo, paap nahi lagega",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, kal result aane wala hai. Mera pass ho ya fail, friends mujhse aage nikle ya peeche... mann bahut ghabra raha hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh iska matlab tujhe apna result se zyada doosron ka result ki chinta hai?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Nahi matlab... par result achha aaye ya bura, dono mein farak toh hota hai na!"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Kisaan jo khet mein beej bota hai, woh barish, dhoop sab soch ke nahi baith jaata. Jeetna-haarna samaan kar ke, apna kaam kar de. Paap iss mein nahi hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:59:10.924Z"
+  },
+  {
+    "verse_id": "2.39",
+    "chapter_number": 2,
+    "verse_number": 39,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "एषा तेऽभिहिता सांख्ये बुद्धिर्योगे त्विमां श्रृणु।\n\nबुद्ध्यायुक्तो यया पार्थ कर्मबन्धं प्रहास्यसि।।2.39।।\n ",
+    "transliteration": "eṣhā te ’bhihitā sānkhye\nbuddhir yoge tvimāṁ śhṛiṇu\nbuddhyā yukto yayā pārtha\nkarma-bandhaṁ prahāsyasi\n",
+    "translation_hindi": "।।2.39।। हे पार्थ! यह समबुद्धि तेरे लिए पहले सांख्ययोगमें कही गयी, अब तू इसको कर्मयोगके विषयमें सुन; जिस समबुद्धिसे युक्त हुआ तू कर्मबन्धनका त्याग कर देगा।\n ",
+    "translation_english": "This Buddhi concerning the Self (Sankhya) has been imparted to you. Now listen to this with regard to Yoga, by following which you will get rid of the bondage of Karma.",
+    "scenario": "Arjun is overwhelmed by too much career advice — coaching waale kuch kehte hain, papa kuch kehte hain, confusion mein fansa hai",
+    "lesson_hinglish": "Gyaan sunna alag baat hai, use kaam mein laana alag — bas suno aur karo",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Krishna, sabhi kuch alag advice dete hain — coaching waale kuch, ghar pe kuch aur. Main toh confuse hi ho gaya hoon!"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Haan Arjun, maine tujhe pehle aatma ka gyaan diya tha. Ab kuch aur sunna chahega?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Aur gyaan? Krishna, main toh pehle waale mein hi ulajh gaya hoon yaar!"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekh, nuska jaanna alag baat hai, dawai peena alag. Ye jo main ab bataunga — ye tere kaam ki cheez hai, jisse tu bandhan se azaad ho jayega."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:59:22.804Z"
+  },
+  {
+    "verse_id": "2.40",
+    "chapter_number": 2,
+    "verse_number": 40,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते।\n\nस्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात्।।2.40।।\n ",
+    "transliteration": "nehābhikrama-nāśho ’sti pratyavāyo na vidyate\nsvalpam apyasya dharmasya trāyate mahato bhayāt\n",
+    "translation_hindi": "।।2.40।। मनुष्यलोकमें इस समबुद्धिरूप धर्मके आरम्भका नाश नहीं होता, इसके अनुष्ठानका उलटा फल भी नहीं होता और इसका थोड़ासा भी अनुष्ठान (जन्म-मरणरूप) महान् भयसे रक्षा कर लेता है।\n ",
+    "translation_english": "Here, there is no loss of effort, nor any accrual of evil. Even a little of this Dharma (called Karma Yoga) protects one from the great fear.",
+    "scenario": "A student who started morning exercise but quit after 3 days feels guilty about giving up",
+    "lesson_hinglish": "Shuru karne ka koi nuksaan nahi, thoda sa bhi kiya toh fayda pakka",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "sad",
+        "text": "Krishna, maine subah yoga shuru kiya tha. Teen din kiya, phir chhod diya. Ab lagta hai sab bekaar gaya."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Bekaar? Arrey, teen din jo kiya, woh kahan gaya?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Matlab? Maine toh poora chhod diya. Adhura kaam ka kya matlab?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "warm_smile",
+        "text": "Khet mein ek bhi beej daal diya toh woh marega nahi. Jab mann kare, paani daal dena. Achhe kaam mein koi nuksaan nahi, sirf faayda hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:59:32.631Z"
+  },
+  {
+    "verse_id": "2.41",
+    "chapter_number": 2,
+    "verse_number": 41,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन।\n\nबहुशाखा ह्यनन्ताश्च बुद्धयोऽव्यवसायिनाम्।।2.41।।\n ",
+    "transliteration": "vyavasāyātmikā buddhir ekeha kuru-nandana\nbahu-śhākhā hyanantāśh cha buddhayo ’vyavasāyinām\n",
+    "translation_hindi": "।।2.41।। हे कुरुनन्दन! इस समबुद्धिकी प्राप्तिके विषयमें व्यवसायात्मिका बुद्धि एक ही होती है। अव्यवसायी मनुष्योंकी बुद्धियाँ अनन्त और बहुशाखाओंवाली ही होती हैं।\n ",
+    "translation_english": "In this (Karma Yoga), O Arjuna, the resolute mind is single-pointed; the minds of the irresolute are multi-branched and endless.",
+    "scenario": "Arjun is overwhelmed trying to prepare for multiple exams, learn coding, maintain social media, and please parents — unable to focus on anything properly",
+    "lesson_hinglish": "Ek lakshya pakka karo, bahut raaste bhatkate hain",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, mera dimaag phat raha hai. Exam bhi, coding bhi seekhni hai, relatives bolte hain government job karo, papa kehte hain CA bano. Kuch samajh nahi aa raha!"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Sab kuch ek saath pakadne ki koshish kar rahe ho na?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Haan! Lekin agar main ek cheez chunu toh baaki sab opportunities haath se nikal jaayengi na?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekho Arjun, khet mein jo ek fasal pe dhyan deta hai, woh phal laata hai. Jo dus beej ek saath bota hai, uska kuch nahi ugta. Ek raasta chuno, pakka chalo."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:59:45.367Z"
+  },
+  {
+    "verse_id": "2.42",
+    "chapter_number": 2,
+    "verse_number": 42,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "यामिमां पुष्पितां वाचं प्रवदन्त्यविपश्चितः।\n\nवेदवादरताः पार्थ नान्यदस्तीति वादिनः।।2.42।।\n ",
+    "transliteration": "yāmimāṁ puṣhpitāṁ vāchaṁ pravadanty-avipaśhchitaḥ\nveda-vāda-ratāḥ pārtha nānyad astīti vādinaḥ\n kāmātmānaḥ swarga-parā janma-karma-phala-pradām\nkriyā-viśheṣha-bahulāṁ bhogaiśhwarya-gatiṁ prati\n",
+    "translation_hindi": "।।2.42 -- 2.43।। हे पृथानन्दन ! जो कामनाओंमें तन्मय हो रहे हैं, स्वर्गको ही श्रेष्ठ माननेवाले हैं, वेदोंमें कहे हुए सकाम कर्मोंमें प्रीति रखनेवाले हैं, भोगोंके सिवाय और कुछ है ही नहीं - ऐसा कहनेवाले हैं, वे अविवेकी मनुष्य इस प्रकारकी जिस पुष्पित (दिखाऊ शोभायुक्त) वाणीको कहा करते हैं, जो कि जन्मरूपी कर्मफलको देनेवाली है तथा भोग और ऐश्वर्यकी प्राप्तिके लिये बहुतसी क्रियाओंका वर्णन करनेवाली है।\n ",
+    "translation_english": "- O Partha, the unwise, who rejoice in the letter of the Vedas, say, \"There is nothing else.\" They are full only of worldly desires and they hanker for heaven. They speak flowery words that offer mirth as the fruit of work. They look upon the Vedas as consisting entirely of varied rites for the attainment of pleasure and power. Those who cling so to pleasure and power are attracted by that speech (offering heavenly rewards) and are unable to develop the resolute will of a concentrated mind.",
+    "scenario": "Arjun sees relatives flaunting wealth and rituals at a tyohaar, questioning if that's the only way to be respected",
+    "lesson_hinglish": "Dikhawa aur asli gyaan mein farak hota hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Krishna, tyohaar pe sabhi bade log bas badhiya kapde, badi puja, aur dakshina ki baatein karte hain. Yahi sab zaruri hai kya?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tujhe lagta hai ki yeh sab dikhane se hi sab kuch mil jayega?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "questioning",
+        "text": "Par sab yahi toh kehte hain — achchhe karam karo, swarg milega, izzat milegi!"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Phool sundor dikhte hain par khushbu asli cheez hai. Jo sirf dikhave ki baatein karte hain, unka mann kabhi shaant nahi hota."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T17:59:56.617Z"
+  },
+  {
+    "verse_id": "2.43",
+    "chapter_number": 2,
+    "verse_number": 43,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "कामात्मानः स्वर्गपरा जन्मकर्मफलप्रदाम्।\n\nक्रियाविशेषबहुलां भोगैश्वर्यगतिं प्रति।।2.43।।\n ",
+    "transliteration": "kāmātmānaḥ svarga-parā \n\n janma-karma-phala-pradām\n\n kriyā-viśeṣa-bahulāṁ\n\n bhogaiśvarya-gatiṁ prati\n",
+    "translation_hindi": "।।2.42 -- 2.43।। हे पृथानन्दन ! जो कामनाओंमें तन्मय हो रहे हैं, स्वर्गको ही श्रेष्ठ माननेवाले हैं, वेदोंमें कहे हुए सकाम कर्मोंमें प्रीति रखनेवाले हैं, भोगोंके सिवाय और कुछ है ही नहीं - ऐसा कहनेवाले हैं, वे अविवेकी मनुष्य इस प्रकारकी जिस पुष्पित (दिखाऊ शोभायुक्त) वाणीको कहा करते हैं, जो कि जन्मरूपी कर्मफलको देनेवाली है तथा भोग और ऐश्वर्यकी प्राप्तिके लिये बहुतसी क्रियाओंका वर्णन करनेवाली है।\n ",
+    "translation_english": "- O Partha, the unwise, who rejoice in the letter of the Vedas, say, \"There is nothing else.\" They are full only of worldly desires and they yearn for heaven. They speak flowery words that offer mirth as the fruit of work. They view the Vedas as consisting entirely of varied rites for the attainment of pleasure and power. Those who cling so to pleasure and power are attracted by that speech (offering heavenly rewards) and are unable to develop the resolute will of a focused mind.",
+    "scenario": "Arjun is obsessed with shortcuts and hacks to get marks, likes, and quick success instead of real learning",
+    "lesson_hinglish": "Dikhava aur fayda ke peeche bhaagne se mann kabhi tikta nahi",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, sab kehte hain — yeh course kar, woh scheme join kar, MBA le, CA ban, phir badi gaadi milegi, foreign jayenge. Main sab kar raha hoon par sukoon nahi hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tum kya chahte ho — sukoon ya dikhawa?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Par sab yahi toh karte hain na? Result, package, rishte mein izzat — yeh sab toh chahiye hi."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Arjun, jaise phoolon se sajaya ped dikhta zaroor hai khoobsurat, par neeche se khokla ho toh gir jaata hai. Inaam ke peeche bhaagega toh mann bhatakta rahega."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T18:00:09.394Z"
+  },
+  {
+    "verse_id": "2.44",
+    "chapter_number": 2,
+    "verse_number": 44,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "भोगैश्वर्यप्रसक्तानां तयापहृतचेतसाम्।\n\nव्यवसायात्मिका बुद्धिः समाधौ न विधीयते।।2.44।।\n ",
+    "transliteration": "bhogaiśwvarya-prasaktānāṁ tayāpahṛita-chetasām\nvyavasāyātmikā buddhiḥ samādhau na vidhīyate\n",
+    "translation_hindi": "।।2.44।। उस पुष्पित वाणीसे जिसका अन्तःकरण हर लिया गया है अर्थात् भोगोंकी तरफ खिंच गया है और जो भोग तथा ऐश्वर्यमें अत्यन्त आसक्त हैं, उन मनुष्योंकी परमात्मामें निश्चयात्मिका बुद्धि नहीं होती।\n ",
+    "translation_english": "- O Partha, the unwise, who rejoice in the letter of the Vedas, say, \"There is nothing else.\" They are full only of worldly desires and they hanker for heaven. They speak flowery words that offer mirth as the fruit of work. They look upon the Vedas as consisting entirely of varied rites for the attainment of pleasure and power. Those who cling so to pleasure and power are attracted by that speech (offering heavenly rewards) and are unable to develop the resolute will of a concentrated mind.",
+    "scenario": "Young person obsessed with new mobile, reels, likes, shopping — can't focus on exam prep",
+    "lesson_hinglish": "Bhog-vilash mein ulajh gaye toh dhyaan nahi lagta",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, padhai karne baithta hoon toh mobile utha leta hoon. Naya phone liya, games khele, reels dekhe... ab exam aa gaya aur kuch yaad nahi!"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh jo cheezein chahiye thi wo sab mil gayi... aur ab?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Ab mann hi nahi lagta padhai mein. Dimag bhatkta rehta hai — yeh lena hai, wo dekhna hai."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Jis thali mein bahut saalan ho, usme roti doobti rehti hai. Bhog-vilash ke chakkar mein ulajh gaye toh ek cheez pe dhyaan kaise lagega?"
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T18:00:22.349Z"
+  },
+  {
+    "verse_id": "2.45",
+    "chapter_number": 2,
+    "verse_number": 45,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "त्रैगुण्यविषया वेदा निस्त्रैगुण्यो भवार्जुन।\n\nनिर्द्वन्द्वो नित्यसत्त्वस्थो निर्योगक्षेम आत्मवान्।।2.45।।\n ",
+    "transliteration": "trai-guṇya-viṣhayā vedā nistrai-guṇyo bhavārjuna\nnirdvandvo nitya-sattva-stho niryoga-kṣhema ātmavān\n",
+    "translation_hindi": "।।2.45।। वेद तीनों गुणोंके कार्यका ही वर्णन करनेवाले हैं; हे अर्जुन! तू तीनों गुणोंसे रहित हो जा, निर्द्वन्द्व हो जा, निरन्तर नित्य वस्तु परमात्मा में स्थित हो जा, योगक्षेमकी चाहना भी मत रख और परमात्मपरायण हो जा।\n ",
+    "translation_english": "The Vedas have the three Gunas as their sphere, O Arjuna. You must be free from the three Gunas and be free from the pairs of opposites. Abide in pure Sattva; never care to acquire things and to protect what has been acquired, but be established in the Self.",
+    "scenario": "Arjun is constantly worried about marks, rank, future naukri, shaadi — always chasing or protecting something",
+    "lesson_hinglish": "Paana aur bachana chhodke, apne asli swaroop mein jee",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, kabhi marks ki chinta, kabhi naukri ki tension, phir shaadi ka pressure. Yeh paane aur bachane ka chakkar khatam hi nahi hota!"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Haan, samajhta hoon. Tum hamesha kuch paane ya kuch bachane mein lage rehte ho."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Toh kya karoon? Bina is sab ke toh zindagi chalti hi nahi!"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekho Arjun, aasman ko koi pakadhta hai kya? Woh toh hai hi. Tum bhi apne asli swaroop mein bas jee lo — paane bachane ke khel se upar."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T18:00:34.965Z"
+  },
+  {
+    "verse_id": "2.46",
+    "chapter_number": 2,
+    "verse_number": 46,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "यावानर्थ उदपाने सर्वतः संप्लुतोदके।\n\nतावान्सर्वेषु वेदेषु ब्राह्मणस्य विजानतः।।2.46।।\n ",
+    "transliteration": "yāvān artha udapāne sarvataḥ samplutodake\ntāvānsarveṣhu vedeṣhu brāhmaṇasya vijānataḥ\n",
+    "translation_hindi": "।।2.46।। सब तरफसे परिपूर्ण महान् जलाशयके प्राप्त होनेपर छोटे गड्ढों में भरे जल में मनुष्यका जितना प्रयोजन रहता है अर्थात् कुछ भी प्रयोजन नहीं रहता, वेदों और शास्त्रोंको तत्त्वसे जाननेवाले ब्रह्मज्ञानीका सम्पूर्ण वेदोंमें उतना ही प्रयोजन रहता है अर्थात् कुछ भी प्रयोजन नहीं रहता।\n ",
+    "translation_english": "What use does a thirsty person have for a water reservoir when all sides of it are flooded—that is the only use of all the Vedas for a Brahmana who knows.",
+    "scenario": "Arjun is overwhelmed collecting notes from 10 different coaching centers for one exam",
+    "lesson_hinglish": "Samajh aa gayi toh bahut saare kaagaz bekaar hain",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, maine paanch coaching ke notes kharide, YouTube pe 20 teachers follow karte hain, phir bhi exam mein kuch samajh nahi aata!"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Itne saare notes? Kuch seekh paaye unse?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Nahi toh! Confusion zyada ho gayi. Sabki kitaabein alag baat bolti hain. Ab kya karoon?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Jab pyaas bujh gayi talab se, toh chhote johar kaam ke nahi. Ek jagah se sachchi samajh aa gayi, toh sau kitaabein bekaar ho jaati hain."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T18:00:46.259Z"
+  },
+  {
+    "verse_id": "2.47",
+    "chapter_number": 2,
+    "verse_number": 47,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।\n\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि।।2.47।।\n ",
+    "transliteration": "karmaṇy-evādhikāras te mā phaleṣhu kadāchana\nmā karma-phala-hetur bhūr mā te saṅgo ’stvakarmaṇi\n",
+    "translation_hindi": "।।2.47।। कर्तव्य-कर्म करनेमें ही तेरा अधिकार है, फलोंमें कभी नहीं। अतः तू कर्मफलका हेतु भी मत बन और तेरी अकर्मण्यतामें भी आसक्ति न हो।\n ",
+    "translation_english": "You have the right to work alone, but not to the fruits of it. Do not be driven by the results of your work, nor have attachment to inaction.",
+    "scenario": "Student stressed about board exam results before even finishing preparation",
+    "lesson_hinglish": "Kaam karo dil se, phal ki chinta chhodo, bas kaam mat chhodo",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, exam mein kitne marks aayenge, yeh soch soch ke padhai hi nahi ho rahi. Result ka darr lag raha hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh marks ke darr mein padhai chhod doge kya?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Nahi, par agar mehnat ke baad bhi acche marks na aaye toh?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Kisaan bhi fasal boote waqt sirf sahi beej aur mehnat pe dhyaan deta hai, barish aur mausam uske haath mein nahi. Tu padhai kar, baaki chhod de."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T18:00:58.649Z"
+  },
+  {
+    "verse_id": "2.48",
+    "chapter_number": 2,
+    "verse_number": 48,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय।\n\nसिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते।।2.48।।\n ",
+    "transliteration": "yoga-sthaḥ kuru karmāṇi saṅgaṁ tyaktvā dhanañjaya\nsiddhy-asiddhyoḥ samo bhūtvā samatvaṁ yoga uchyate\n",
+    "translation_hindi": "।।2.48।। हे धनञ्जय ! तू आसक्तिका त्याग करके सिद्धि-असिद्धिमें सम होकर योगमें स्थित हुआ कर्मोंको कर; क्योंकि समत्व ही योग कहा जाता है।\n ",
+    "translation_english": "Abandoning attachment and established in Yoga, perform works, viewing success and failure with an even mind. Evenness of mind is said to be Yoga.",
+    "scenario": "Arjun is stressed about upcoming board exam results, constantly checking phone and unable to focus on anything else",
+    "lesson_hinglish": "Kaam poore mann se karo, result ki fikar chhod do",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, board exam ke baad se mobile haath se nahi chhoot raha. Har ghante result check kar raha hoon. Kuch aur kaam hi nahi ho pa raha!"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Aur result jaldi aa jayega isse?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Nahi... par agar achhe marks nahi aaye toh? Sab mehnat bekar?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Kisaan khet mein poora mann lagakar beej bota hai, phir shanti se baarish ka intezaar karta hai. Kaam karo dhyaan se, phal ki chinta chhod do. Yehi asli shaanti hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T18:01:10.305Z"
+  },
+  {
+    "verse_id": "2.49",
+    "chapter_number": 2,
+    "verse_number": 49,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "दूरेण ह्यवरं कर्म बुद्धियोगाद्धनञ्जय।\n\nबुद्धौ शरणमन्विच्छ कृपणाः फलहेतवः।।2.49।।\n ",
+    "transliteration": "dūreṇa hy-avaraṁ karma buddhi-yogād dhanañjaya\nbuddhau śharaṇam anvichchha kṛipaṇāḥ phala-hetavaḥ\n",
+    "translation_hindi": "।।2.49।। बुद्धियोग-(समता) की अपेक्षा सकामकर्म दूरसे (अत्यन्त) ही निकृष्ट है। अतः हे धनञ्जय ! तू बुद्धि (समता) का आश्रय ले; क्योंकि फलके हेतु बननेवाले अत्यन्त दीन हैं।\n ",
+    "translation_english": "Action done with attachment, O Arjuna, is far inferior to action done with evenness of mind. Seek refuge in evenness of mind; those who act with a motive for results are miserable.",
+    "scenario": "Arjun is obsessed with exam marks and compares his score with everyone, losing peace",
+    "lesson_hinglish": "Kaam karo, fal ki chinta chhodo — yahin shaanti hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, maine itni mehnat ki thi padhai mein, par Sharma ji ke bete se kam number aaye. Ab ghar pe sab comparison kar rahe hain."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tumhari mehnat bekaar ho gayi kya?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Nahi, par fir fal ki chinta kyun na karoon? Number hi toh dikhte hain sabko!"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekho, khet mein beej daalo aur roz paani ka bharosa rakho, ya fal todne ka sapna dekho? Jo fal ki chinta mein jalta hai, woh hamesha dukhi rehta hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T18:01:21.588Z"
+  },
+  {
+    "verse_id": "2.50",
+    "chapter_number": 2,
+    "verse_number": 50,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते।\n\nतस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम्।।2.50।।\n ",
+    "transliteration": "buddhi-yukto jahātīha ubhe sukṛita-duṣhkṛite\ntasmād yogāya yujyasva yogaḥ karmasu kauśhalam\n",
+    "translation_hindi": "।।2.50।। बुद्धि-(समता) से युक्त मनुष्य यहाँ जीवित अवस्थामें ही पुण्य और पाप दोनोंका त्याग कर देता है। अतः तू योग-(समता-) में लग जा, क्योंकि योग ही कर्मोंमें कुशलता है।\n ",
+    "translation_english": "A person with an evenness of mind discards both good and evil here and now. Therefore, strive for Yoga; for Yoga is skill in action.",
+    "scenario": "Arjun is obsessed with results — exam mein kitne number aaye, dost usse zyada kaise score kar gaya",
+    "lesson_hinglish": "Result pe nahi, kaam ko achhe se karne pe dhyaan de",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, main padhta bhi hoon, phir bhi number kam aate hain. Aur Rohit ko dekho, usse zyada aaye. Kya fayda itni mehnat ka?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tum padhte ho ya sirf achhe number laane ke liye padhte ho?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Dono mein farak kya hai? Padhai ka matlab hi toh achhe marks laana hai na?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Cricketer jab sirf score sochta hai, out ho jaata hai. Par jab bas har ball ko achhe se khelne pe dhyaan de, runs apne aap aate hain. Yogah karmasu kaushalam."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T18:01:32.954Z"
+  },
+  {
+    "verse_id": "2.51",
+    "chapter_number": 2,
+    "verse_number": 51,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "कर्मजं बुद्धियुक्ता हि फलं त्यक्त्वा मनीषिणः।\n\nजन्मबन्धविनिर्मुक्ताः पदं गच्छन्त्यनामयम्।।2.51।।\n ",
+    "transliteration": "karma-jaṁ buddhi-yuktā hi phalaṁ tyaktvā manīṣhiṇaḥ\njanma-bandha-vinirmuktāḥ padaṁ gachchhanty-anāmayam\n",
+    "translation_hindi": "।।2.51।। समतायुक्त मनीषी साधक कर्मजन्य फलका त्याग करके जन्मरूप बन्धनसे मुक्त होकर निर्विकार पदको प्राप्त हो जाते हैं।\n ",
+    "translation_english": "The wise, who possess evenness of mind, relinquish the fruits born of action, and are freed from the bondage of birth, going to the region beyond all ills.",
+    "scenario": "Arjun is stressed about board exam results, constantly checking phone for updates",
+    "lesson_hinglish": "Kaam karo dil se, result ki chinta chhod do — sukoon wahi hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, board exam diye hain, ab bas result ka intezaar hai. Har ghante phone check karta hoon, neend bhi nahi aati."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Khet mein beej daal diya, ab baar-baar zameen khodoge toh kya ugega?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Toh kya result ki parwaah hi na karoon? Achhe marks chahiye na!"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Mehnat poori ki thi na? Toh ab fikar chhod do. Jo kaam dil se karta hai, uska mann shant rehta hai — chahe fal kuch bhi ho."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T18:01:43.093Z"
+  },
+  {
+    "verse_id": "2.52",
+    "chapter_number": 2,
+    "verse_number": 52,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "यदा ते मोहकलिलं बुद्धिर्व्यतितरिष्यति।\n\nतदा गन्तासि निर्वेदं श्रोतव्यस्य श्रुतस्य च।।2.52।।\n ",
+    "transliteration": "yadā te moha-kalilaṁ buddhir vyatitariṣhyati\ntadā gantāsi nirvedaṁ śhrotavyasya śhrutasya cha\n",
+    "translation_hindi": "।।2.52।। जिस समय तेरी बुद्धि मोहरूपी दलदलको तर जायगी, उसी समय तू सुने हुए और सुननेमें आनेवाले भोगोंसे वैराग्यको प्राप्त हो जायगा।\n ",
+    "translation_english": "When your intellect has passed beyond the tangle of delusion, you will yourself feel disgusted with what you have heard and what you will hear.",
+    "scenario": "Arjun is overwhelmed by conflicting advice from relatives, friends, and social media about career choices",
+    "lesson_hinglish": "Jab dimaag saaf hoga, sab shor se upar uth jaoge",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, sab kuch sunke dimaag kharab ho gaya hai. Mummy kehti hai government job lo, papa kehti hai engineering karo, dost kehte hain apna passion follow karo."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Haan, har koi apni apni rai deta hai. Aur tu sab sunke confuse ho gaya?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Bilkul! Aur kal koi aur kuch kahega, parso koi aur. Ye shor khatam kaise hoga?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Jab naddi ka paani saaf ho jaata hai, tab pathar bhi dikhne lagte hain. Tera mann jab sach samajh lega, tab sab baatein faltu lagegi."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T18:01:56.343Z"
+  },
+  {
+    "verse_id": "2.53",
+    "chapter_number": 2,
+    "verse_number": 53,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "श्रुतिविप्रतिपन्ना ते यदा स्थास्यति निश्चला।\n\nसमाधावचला बुद्धिस्तदा योगमवाप्स्यसि।।2.53।।\n ",
+    "transliteration": "śhruti-vipratipannā te yadā sthāsyati niśhchalā\nsamādhāv-achalā buddhis tadā yogam avāpsyasi\n",
+    "translation_hindi": "।।2.53।। जिस कालमें शास्त्रीय मतभेदोंसे विचलित हुई तेरी बुद्धि निश्चल हो जायगी और परमात्मामें अचल हो जायगी, उस कालमें तू योगको प्राप्त हो जायगा।\n ",
+    "translation_english": "When your intellect, having been well enlightened by hearing from Me and firmly placed, stands unshaken in a concentrated mind, then you will attain the vision of the Self.",
+    "scenario": "Arjun is confused by contradictory career advice from relatives, teachers, and social media influencers",
+    "lesson_hinglish": "Sabki suno, apni karo — mann sthir ho toh raasta khud mil jaata hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "stressed",
+        "text": "Krishna, koi kehta hai engineering karo, koi doctor bano bolta hai, koi YouTube pe kehta business karo. Dimaag ghoom raha hai, kuch samajh nahi aa raha!"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Haan, aajkal toh har taraf se gyaan ki baarish ho rahi hai na?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Toh main karu kya? Sabki baaton mein ulajh ke aur confused ho jaata hoon!"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekho Arjun, jab paani hilta rehta hai toh taali mein apna chehra saaf nahi dikhta. Mann sthir ho toh raasta khud dikhne lagta hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T18:02:07.667Z"
+  },
+  {
+    "verse_id": "2.54",
+    "chapter_number": 2,
+    "verse_number": 54,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "अर्जुन उवाच\n\nस्थितप्रज्ञस्य का भाषा समाधिस्थस्य केशव।\n\nस्थितधीः किं प्रभाषेत किमासीत व्रजेत किम्।।2.54।।\n ",
+    "transliteration": "arjuna uvācha\nsthita-prajñasya kā bhāṣhā samādhi-sthasya keśhava\nsthita-dhīḥ kiṁ prabhāṣheta kim āsīta vrajeta kim\n",
+    "translation_hindi": "।।2.54।। अर्जुन बोले - हे केशव ! परमात्मामें स्थित स्थिर बुद्धिवाले मनुष्यके क्या लक्षण होते हैं? वह स्थिर बुद्धिवाला मनुष्य कैसे बोलता है, कैसे बैठता है और कैसे चलता है?\n ",
+    "translation_english": "Arjuna said, \"What is the mode of speech of one who is of firm wisdom, established in the control of the mind? What does a man of firm wisdom speak, O Krsna? How does he sit? How does he move?\"",
+    "scenario": "Young person curious about what truly wise, peaceful people are like in daily life",
+    "lesson_hinglish": "Sachcha gyaan chaal-dhal mein dikhta hai, sirf baaton mein nahi",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "curious",
+        "text": "Krishna, sabko toh gyaan hai — lectures dete rehte hain. Par sachcha gyaani kaise hota hai? Kaise bolta hai, kaise chalta hai?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "gentle_smile",
+        "text": "Badhiya sawaal, Arjun! Asli cheez toh yeh jaanना hai ki gyaan jeevन mein kaise utarta hai."
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "questioning",
+        "text": "Haan! Badi-badi baatein toh sab kar lete hain. Par uski pehchaan kya hai jo sach mein shant hai andar se?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Jaise aam ka ped phal se pehchana jaata hai, waise gyaani uski chaal-dhal se pehchana jaata hai — kaise bolta, baithta, chalta hai. Asli gyaan jeene mein dikhta hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T18:02:19.750Z"
+  },
+  {
+    "verse_id": "2.55",
+    "chapter_number": 2,
+    "verse_number": 55,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "श्री भगवानुवाच\n\nप्रजहाति यदा कामान् सर्वान् पार्थ मनोगतान्।\n\nआत्मन्येवात्मना तुष्टः स्थितप्रज्ञस्तदोच्यते।।2.55।।\n ",
+    "transliteration": "śhrī bhagavān uvācha\nprajahāti yadā kāmān sarvān pārtha mano-gatān\nātmany-evātmanā tuṣhṭaḥ sthita-prajñas tadochyate\n",
+    "translation_hindi": "।।2.55।। श्रीभगवान् बोले - हे पृथानन्दन ! जिस कालमें साधक मनोगत सम्पूर्ण कामनाओंका अच्छी तरह त्याग कर देता है और अपने-आपसे अपने-आपमें ही सन्तुष्ट रहता है, उस कालमें वह स्थितप्रज्ञ कहा जाता है।\n ",
+    "translation_english": "The Lord said, \"When a man renounces all the desires of the mind and is content with himself, then he is said to possess firm wisdom.\"",
+    "scenario": "Arjun keeps buying new things hoping they'll make him happy but still feels empty",
+    "lesson_hinglish": "Khushi bahar se nahi, apne andar se aati hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Krishna, naya mobile liya, naye joote liye, phir bhi mann mein shaanti nahi hai. Kya chahiye mujhe?"
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh ab kya chahiye next? Naya kuch aur?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Yahi toh problem hai! Pata nahi kya chahiye... bas lagta hai kuch toh mile jo mujhe khush kar de."
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekh Arjun, bhookh lagi ho toh chahe dus tarah ki mithai saamne rakho, pet bhar gaya toh gulab jamun bhi bekar lagega. Santushti apne bheetar se aati hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T18:02:30.543Z"
+  },
+  {
+    "verse_id": "2.57",
+    "chapter_number": 2,
+    "verse_number": 57,
+    "chapter_name": "Sankhya Yoga",
+    "sanskrit": "यः सर्वत्रानभिस्नेहस्तत्तत्प्राप्य शुभाशुभम्।\n\nनाभिनन्दति न द्वेष्टि तस्य प्रज्ञा प्रतिष्ठिता।।2.57।।\n ",
+    "transliteration": "yaḥ sarvatrānabhisnehas tat tat prāpya śhubhāśhubham\nnābhinandati na dveṣhṭi tasya prajñā pratiṣhṭhitā\n",
+    "translation_hindi": "।।2.57।। सब जगह आसक्तिरहित हुआ जो मनुष्य उस-उस शुभ-अशुभको प्राप्त करके न तो अभिनन्दित होता है और न द्वेष करता है, उसकी बुद्धि प्रतिष्ठित है।\n ",
+    "translation_english": "He who has no love on any side, who, upon finding good or evil, neither rejoices nor hates—his wisdom is firmly set.",
+    "scenario": "Arjun's mood swings wildly based on exam results and relatives' reactions at home",
+    "lesson_hinglish": "Achhe-bure mein sama rehna seekho, tab mann sthir hota hai",
+    "dialogue": {
+      "panel_1": {
+        "character": "arjun",
+        "pose": "confused",
+        "text": "Krishna, ek din marks achhe aaye toh sab taareef karte hain. Agle din kharab result toh ghar mein koi baat nahi karta. Yeh upar-neeche bohot pareshan karti hai."
+      },
+      "panel_2": {
+        "character": "krishna",
+        "pose": "listening",
+        "text": "Toh tum khushi aur dukh dono mein ghoomte rehte ho, haina?"
+      },
+      "panel_3": {
+        "character": "arjun",
+        "pose": "worried",
+        "text": "Haan! Kabhi bahut khush, kabhi ekdum udaas. Isse mann kabhi shaant hi nahi rehta. Kya karoon?"
+      },
+      "panel_4": {
+        "character": "krishna",
+        "pose": "wise_smile",
+        "text": "Dekho Arjun, jaise cricket mein ek ball pe chaukka aur dusri pe wicket — dono mein sar thanda rakhna padta hai. Wahi sthir buddhi hai."
+      }
+    },
+    "reviewed": false,
+    "generated_at": "2026-05-16T18:03:41.161Z"
+  }
+]
