@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "generate-sample": "node src/generate-dialogues.js --sample",
-    "generate-all": "node src/generate-dialogues.js --all"
+    "generate-all": "node src/generate-dialogues.js --all",
+    "preview": "node src/preview.js",
+    "preview-all": "node src/preview.js --all"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.39.0",
