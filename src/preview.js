@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "fs";
 import { resolve } from "path";
 
-const TEMPLATE_PATH = "./templates/four-panel.html";
+const TEMPLATE_PATH = "./templates/comic-page.html";
 const DATA_PATH = "./data/gita_comic_content.json";
 const OUTPUT_DIR = "./output/previews";
 
