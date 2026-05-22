@@ -1,41 +1,33 @@
 <!DOCTYPE html>
 <html lang="hi">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gita Wali Baat — {{VERSE_ID}}</title>
+  <title>Hey Kanha — {{VERSE_ID}}</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&family=Tiro+Devanagari+Hindi&display=swap');
 
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
     body {
       width: 600px;
       margin: 0 auto;
-      background: #2a2a2a;
+      background: #1a1a1a;
     }
 
     /* ═══════════════════════════════════════
-       THE COMIC PAGE
+       THE COMIC PAGE — CLEAN COMIC BOOK
        ═══════════════════════════════════════ */
     .comic-page {
       width: 600px;
-      min-height: 860px;
+      min-height: 870px;
       position: relative;
-      /* Aged paper base */
-      background: #F5E6C8;
-      background-image:
-        /* Paper grain noise */
-        url("data:image/svg+xml,%3Csvg width='6' height='6' viewBox='0 0 6 6' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 5h1v1H1V5zm3-3h1v1H4V2zm-1 4h1v1H3V6zM5 0h1v1H5V0zM0 2h1v1H0V2z' fill='%23000' fill-opacity='.03'/%3E%3C/svg%3E"),
-        /* Subtle age staining */
-        radial-gradient(ellipse at 20% 80%, rgba(160,120,60,0.15) 0%, transparent 60%),
-        radial-gradient(ellipse at 80% 20%, rgba(140,100,50,0.1) 0%, transparent 50%),
-        radial-gradient(ellipse at 50% 50%, rgba(180,150,100,0.05) 0%, transparent 70%);
-      /* Worn page edge shadow */
-      box-shadow:
-        inset 3px 3px 15px rgba(100,70,30,0.15),
-        inset -3px -3px 15px rgba(100,70,30,0.1),
-        4px 4px 20px rgba(0,0,0,0.4);
+      background: #FFFFFF;
     }
 
     /* ─── Top Title Bar ────────────────── */
@@ -43,29 +35,31 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 10px 16px 8px;
-      border-bottom: 3px solid #1a1a1a;
+      padding: 10px 14px 8px;
+      background: #FFFFFF;
+      border-bottom: 4px solid #111111;
     }
 
     .title-bar .brand {
       font-family: 'Bangers', cursive;
-      font-size: 22px;
-      color: #1a1a1a;
+      font-size: 24px;
+      color: #111111;
       letter-spacing: 1.5px;
     }
 
     .title-bar .brand .accent {
       font-family: 'Tiro Devanagari Hindi', serif;
-      color: #C41E1E;
+      color: #CC2222;
+      font-size: 26px;
     }
 
     .title-bar .verse-num {
       font-family: 'Bangers', cursive;
-      font-size: 16px;
-      color: #1a1a1a;
-      background: #FFD93D;
-      padding: 2px 10px;
-      border: 2px solid #1a1a1a;
+      font-size: 15px;
+      color: #111111;
+      background: #FFD700;
+      padding: 3px 12px;
+      border: 2.5px solid #111111;
       border-radius: 3px;
     }
 
@@ -74,50 +68,41 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       grid-template-rows: 1fr 1fr;
-      gap: 0px;
-      padding: 10px 12px;
-      height: calc(860px - 52px - 48px);
+      gap: 5px;
+      padding: 5px;
+      background: #111111;
+      height: calc(870px - 50px - 46px);
     }
 
     /* ─── Individual Panel ─────────────── */
     .panel {
-      border: 3px solid #1a1a1a;
       position: relative;
       overflow: hidden;
       display: flex;
       flex-direction: column;
     }
 
-    /* Panel backgrounds — vintage comic flat colors */
-    .panel:nth-child(1) { background: #C9DCE8; } /* Soft blue */
-    .panel:nth-child(2) { background: #E8D5B8; } /* Warm sand */
-    .panel:nth-child(3) { background: #D4E0C8; } /* Soft sage green */
-    .panel:nth-child(4) { background: #F0DFA0; } /* Golden wisdom */
-
-    /* Shared panel gutters (white gap effect) */
-    .panel:nth-child(1) { margin: 0 3px 3px 0; }
-    .panel:nth-child(2) { margin: 0 0 3px 3px; }
-    .panel:nth-child(3) { margin: 3px 3px 0 0; }
-    .panel:nth-child(4) { margin: 3px 0 0 3px; }
-
-    /* ─── Narration Caption Box ────────── */
-    .caption {
-      position: absolute;
-      top: 8px;
-      left: 8px;
-      right: 8px;
-      background: #FFE066;
-      border: 2px solid #1a1a1a;
-      padding: 5px 10px;
-      font-family: 'Comic Neue', cursive;
-      font-size: 11px;
-      font-weight: 700;
-      color: #1a1a1a;
-      line-height: 1.3;
-      z-index: 10;
-      text-transform: uppercase;
-      letter-spacing: 0.3px;
+    /* Panel backgrounds — flat muted illustration colors */
+    .panel:nth-child(1) {
+      background: #B8CCE0;
     }
+
+    /* Muted sky blue */
+    .panel:nth-child(2) {
+      background: #E0D4BE;
+    }
+
+    /* Warm beige */
+    .panel:nth-child(3) {
+      background: #C4D9C0;
+    }
+
+    /* Soft green */
+    .panel:nth-child(4) {
+      background: #EDE0A0;
+    }
+
+    /* Warm gold */
 
     /* ─── Character Image Area ─────────── */
     .character {
@@ -131,22 +116,22 @@
     }
 
     .character img {
-      max-height: 260px;
+      max-height: 270px;
       max-width: 90%;
       object-fit: contain;
-      filter: drop-shadow(2px 3px 4px rgba(0,0,0,0.2));
+      filter: drop-shadow(2px 3px 4px rgba(0, 0, 0, 0.15));
     }
 
     /* Arjun panels — character on the left */
     .panel.arjun .character {
       justify-content: flex-start;
-      padding-left: 15px;
+      padding-left: 12px;
     }
 
     /* Krishna panels — character on the right */
     .panel.krishna .character {
       justify-content: flex-end;
-      padding-right: 15px;
+      padding-right: 12px;
     }
 
     /* ─── Speech Bubbles ───────────────── */
@@ -154,77 +139,78 @@
       position: absolute;
       z-index: 20;
       background: #FFFFFF;
-      border: 2.5px solid #1a1a1a;
-      border-radius: 20px;
+      border: 2.5px solid #111111;
+      border-radius: 22px;
       padding: 10px 14px;
       font-family: 'Comic Neue', cursive;
       font-size: 13.5px;
       font-weight: 700;
-      line-height: 1.35;
-      color: #1a1a1a;
-      max-width: 75%;
+      line-height: 1.4;
+      color: #111111;
+      max-width: 72%;
+      box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.08);
     }
 
     /* Bubble tail — pointing down to character */
     .bubble::after {
       content: '';
       position: absolute;
-      bottom: -14px;
+      bottom: -13px;
       width: 0;
       height: 0;
     }
 
     /* Arjun's bubble — top-right area, tail points down-left */
     .panel.arjun .bubble {
-      top: 12px;
+      top: 10px;
       right: 10px;
       left: auto;
     }
 
     .panel.arjun .bubble::after {
-      left: 20px;
+      left: 22px;
       border-left: 10px solid transparent;
       border-right: 10px solid transparent;
-      border-top: 14px solid #1a1a1a;
+      border-top: 13px solid #111111;
     }
 
     .panel.arjun .bubble::before {
       content: '';
       position: absolute;
-      bottom: -10px;
-      left: 22px;
+      bottom: -9px;
+      left: 24px;
       width: 0;
       height: 0;
       border-left: 7px solid transparent;
       border-right: 7px solid transparent;
-      border-top: 11px solid #FFFFFF;
+      border-top: 10px solid #FFFFFF;
       z-index: 1;
     }
 
     /* Krishna's bubble — top-left area, tail points down-right */
     .panel.krishna .bubble {
-      top: 12px;
+      top: 10px;
       left: 10px;
       right: auto;
     }
 
     .panel.krishna .bubble::after {
-      right: 20px;
+      right: 22px;
       border-left: 10px solid transparent;
       border-right: 10px solid transparent;
-      border-top: 14px solid #1a1a1a;
+      border-top: 13px solid #111111;
     }
 
     .panel.krishna .bubble::before {
       content: '';
       position: absolute;
-      bottom: -10px;
-      right: 22px;
+      bottom: -9px;
+      right: 24px;
       width: 0;
       height: 0;
       border-left: 7px solid transparent;
       border-right: 7px solid transparent;
-      border-top: 11px solid #FFFFFF;
+      border-top: 10px solid #FFFFFF;
       z-index: 1;
     }
 
@@ -233,23 +219,23 @@
       font-family: 'Bangers', cursive;
       font-size: 12px;
       letter-spacing: 1px;
-      margin-bottom: 2px;
+      margin-bottom: 3px;
       text-transform: uppercase;
     }
 
-    .panel.arjun .bubble .name { color: #B91C1C; }
-    .panel.krishna .bubble .name { color: #1D4ED8; }
-
-    /* ─── Panel 4 Special — Wisdom Glow ── */
-    .panel.wisdom {
-      border-color: #8B6914;
-      border-width: 3.5px;
-      box-shadow: inset 0 0 30px rgba(255,215,0,0.2);
+    .panel.arjun .bubble .name {
+      color: #B91C1C;
     }
 
+    .panel.krishna .bubble .name {
+      color: #1D4ED8;
+    }
+
+    /* ─── Panel 4 Special — Wisdom Panel ── */
     .panel.wisdom .bubble {
-      background: #FFFFF0;
+      background: #FFFFF5;
       border-color: #8B6914;
+      border-width: 3px;
     }
 
     .panel.wisdom .bubble::after {
@@ -257,7 +243,28 @@
     }
 
     .panel.wisdom .bubble::before {
-      border-top-color: #FFFFF0;
+      border-top-color: #FFFFF5;
+    }
+
+    .panel.wisdom .bubble .name {
+      color: #8B6914;
+    }
+
+    /* ─── Narration Caption Box ────────── */
+    .caption {
+      position: absolute;
+      bottom: 8px;
+      left: 8px;
+      right: 8px;
+      background: #FFFFFF;
+      border: 2px solid #111111;
+      padding: 5px 10px;
+      font-family: 'Comic Neue', cursive;
+      font-size: 11px;
+      font-weight: 700;
+      color: #111111;
+      line-height: 1.3;
+      z-index: 10;
     }
 
     /* ─── Bottom Strip ─────────────────── */
@@ -265,15 +272,16 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 8px 16px 10px;
-      border-top: 3px solid #1a1a1a;
+      padding: 8px 14px 10px;
+      background: #FFFFFF;
+      border-top: 4px solid #111111;
     }
 
     .bottom-strip .scene-text {
       font-family: 'Comic Neue', cursive;
-      font-size: 11px;
+      font-size: 11.5px;
       font-weight: 700;
-      color: #5C4A2A;
+      color: #333333;
       font-style: italic;
       max-width: 70%;
       line-height: 1.3;
@@ -281,112 +289,80 @@
 
     .bottom-strip .page-info {
       font-family: 'Bangers', cursive;
-      font-size: 13px;
-      color: #C41E1E;
+      font-size: 14px;
+      color: #CC2222;
       letter-spacing: 1px;
-    }
-
-    /* ─── Worn/Aged Effects ─────────────── */
-    .comic-page::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background:
-        /* Top-left corner stain */
-        radial-gradient(ellipse at 5% 5%, rgba(120,80,30,0.08) 0%, transparent 40%),
-        /* Bottom-right corner stain */
-        radial-gradient(ellipse at 95% 95%, rgba(100,70,20,0.1) 0%, transparent 35%);
-      pointer-events: none;
-      z-index: 100;
-    }
-
-    /* Subtle page fold line */
-    .comic-page::after {
-      content: '';
-      position: absolute;
-      top: 0;
-      bottom: 0;
-      left: 50%;
-      width: 1px;
-      background: linear-gradient(
-        to bottom,
-        transparent 5%,
-        rgba(100,70,30,0.06) 20%,
-        rgba(100,70,30,0.08) 50%,
-        rgba(100,70,30,0.06) 80%,
-        transparent 95%
-      );
-      pointer-events: none;
-      z-index: 100;
     }
   </style>
 </head>
+
 <body>
 
-<div class="comic-page">
+  <div class="comic-page">
 
-  <!-- Title Bar -->
-  <div class="title-bar">
-    <div class="brand"><span class="accent">गीता</span> WALI BAAT</div>
-    <div class="verse-num">{{VERSE_ID}}</div>
+    <!-- Title Bar -->
+    <div class="title-bar">
+      <div class="brand"><span class="accent">हे</span> KANHA</div>
+      <div class="verse-num">{{VERSE_ID}}</div>
+    </div>
+
+    <!-- ═══ THE PANELS ═══ -->
+    <div class="panels">
+
+      <!-- PANEL 1: Arjun speaks -->
+      <div class="panel arjun">
+        <div class="bubble">
+          <div class="name">Arjun</div>
+          {{PANEL_1_TEXT}}
+        </div>
+        <div class="character">
+          <img src="../assets/characters/arjuna_base.png" alt="Arjun">
+        </div>
+      </div>
+
+      <!-- PANEL 2: Krishna responds -->
+      <div class="panel krishna">
+        <div class="bubble">
+          <div class="name">Krishna</div>
+          {{PANEL_2_TEXT}}
+        </div>
+        <div class="character">
+          <img src="../assets/characters/krishna_base.png" alt="Krishna">
+        </div>
+      </div>
+
+      <!-- PANEL 3: Arjun reacts -->
+      <div class="panel arjun">
+        <div class="bubble">
+          <div class="name">Arjun</div>
+          {{PANEL_3_TEXT}}
+        </div>
+        <div class="character">
+          <img src="../assets/characters/arjuna_base.png" alt="Arjun">
+        </div>
+      </div>
+
+      <!-- PANEL 4: Krishna's wisdom -->
+      <div class="panel krishna wisdom">
+        <div class="bubble">
+          <div class="name">Krishna ✦</div>
+          {{PANEL_4_TEXT}}
+        </div>
+        <div class="character">
+          <img src="../assets/characters/krishna_smile.png" alt="Krishna">
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom Strip -->
+    <div class="bottom-strip">
+      <div class="scene-text">{{SCENARIO}}</div>
+      <div class="page-info">heykanha.com</div>
+    </div>
+
   </div>
-
-  <!-- ═══ THE PANELS ═══ -->
-  <div class="panels">
-
-    <!-- PANEL 1: Arjun speaks -->
-    <div class="panel arjun">
-      <div class="bubble">
-        <div class="name">Arjun</div>
-        {{PANEL_1_TEXT}}
-      </div>
-      <div class="character">
-        <img src="../assets/characters/arjuna_base.png" alt="Arjun">
-      </div>
-    </div>
-
-    <!-- PANEL 2: Krishna responds -->
-    <div class="panel krishna">
-      <div class="bubble">
-        <div class="name">Krishna</div>
-        {{PANEL_2_TEXT}}
-      </div>
-      <div class="character">
-        <img src="../assets/characters/krishna_base.png" alt="Krishna">
-      </div>
-    </div>
-
-    <!-- PANEL 3: Arjun reacts -->
-    <div class="panel arjun">
-      <div class="bubble">
-        <div class="name">Arjun</div>
-        {{PANEL_3_TEXT}}
-      </div>
-      <div class="character">
-        <img src="../assets/characters/arjuna_base.png" alt="Arjun">
-      </div>
-    </div>
-
-    <!-- PANEL 4: Krishna's wisdom -->
-    <div class="panel krishna wisdom">
-      <div class="bubble">
-        <div class="name">Krishna ✦</div>
-        {{PANEL_4_TEXT}}
-      </div>
-      <div class="character">
-        <img src="../assets/characters/krishna_smile.png" alt="Krishna">
-      </div>
-    </div>
-
-  </div>
-
-  <!-- Bottom Strip -->
-  <div class="bottom-strip">
-    <div class="scene-text">{{SCENARIO}}</div>
-    <div class="page-info">gitawalibaat.com</div>
-  </div>
-
-</div>
 
 </body>
+
 </html>
