@@ -1,0 +1,12 @@
+{
+  "subscribers": [
+    {
+      "email": "priya.beingdev@gmail.com",
+      "name": "Priya",
+      "subscribed_at": "2026-05-24T00:00:00.000Z",
+      "active": true
+    }
+  ],
+  "last_sent_verse": null,
+  "current_verse_index": 0
+}

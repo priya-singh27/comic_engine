@@ -9,11 +9,20 @@
     "preview": "node src/preview.js",
     "preview-all": "node src/preview.js --all",
     "render": "node src/renderer.js",
-    "render-all": "node src/renderer.js --all"
+    "render-all": "node src/renderer.js --all",
+    "send": "node src/send-email.js",
+    "send-test": "node src/send-email.js --test",
+    "send-dry": "node src/send-email.js --dry-run",
+    "upload": "node src/upload-to-r2.js",
+    "upload-all": "node src/upload-to-r2.js --all",
+    "daily": "node src/daily-cron.js",
+    "daily-dry": "node src/daily-cron.js --dry"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.39.0",
+    "@aws-sdk/client-s3": "^3.1053.0",
     "dotenv": "^16.4.0",
-    "puppeteer": "^25.0.4"
+    "puppeteer": "^25.0.4",
+    "resend": "^6.12.3"
   }
 }

@@ -1,0 +1,58 @@
+# GitHub Actions — Send daily comic at 7:00 AM IST (1:30 AM UTC)
+# Free tier: 2000 minutes/month — this uses ~2 min/day = 60 min/month
+
+name: Daily Comic
+
+on:
+  schedule:
+    # 1:30 AM UTC = 7:00 AM IST
+    - cron: '30 1 * * *'
+  
+  # Allow manual trigger from GitHub UI
+  workflow_dispatch:
+
+jobs:
+  send-daily-comic:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Render today's comic
+        run: node src/renderer.js $(node -e "
+          const d = JSON.parse(require('fs').readFileSync('data/subscribers.json','utf-8'));
+          const v = JSON.parse(require('fs').readFileSync('data/gita_comic_content.json','utf-8'));
+          console.log(v[d.current_verse_index || 0].verse_id);
+        ")
+
+      - name: Upload to R2
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+          R2_PUBLIC_URL: ${{ secrets.R2_PUBLIC_URL }}
+        run: node src/upload-to-r2.js $(node -e "
+          const d = JSON.parse(require('fs').readFileSync('data/subscribers.json','utf-8'));
+          const v = JSON.parse(require('fs').readFileSync('data/gita_comic_content.json','utf-8'));
+          console.log(v[d.current_verse_index || 0].verse_id);
+        ")
+
+      - name: Send emails
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          R2_PUBLIC_URL: ${{ secrets.R2_PUBLIC_URL }}
+        run: node src/send-email.js
+
+      - name: Commit updated subscriber state
+        run: |
